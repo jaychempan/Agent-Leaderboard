@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-10T16:50:22.235368+00:00",
+    "updated_at": "2026-12-11T02:32:39.629423+00:00",
     "min_stars": 50,
-    "total": 1299,
+    "total": 1300,
     "type": "auto_research"
   },
   "categories": {
@@ -40,11 +40,11 @@
       "label": "通用研究",
       "icon": "🤖",
       "color": "#8b949e",
-      "count": 683
+      "count": 684
     }
   },
   "use_case_stats": {
-    "自主代理": 1008,
+    "自主代理": 1009,
     "代码研究": 380,
     "学术文献": 221,
     "资源列表": 170,
@@ -63,8 +63,8 @@
       "id": 1136590548,
       "full_name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 320715,
-      "forks": 46974,
+      "stars": 320918,
+      "forks": 47008,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -78,7 +78,7 @@
       ],
       "url": "https://github.com/affaan-m/ECC",
       "created_at": "2026-01-18T00:51:51Z",
-      "updated_at": "2026-12-10T16:47:59Z",
+      "updated_at": "2026-12-11T02:29:15Z",
       "category": "general",
       "categories": [
         "general"
@@ -92,8 +92,8 @@
       "id": 909213664,
       "full_name": "TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
-      "stars": 126009,
-      "forks": 24086,
+      "stars": 126032,
+      "forks": 24089,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -104,7 +104,7 @@
       ],
       "url": "https://github.com/TauricResearch/TradingAgents",
       "created_at": "2024-12-28T03:31:08Z",
-      "updated_at": "2026-12-10T16:48:35Z",
+      "updated_at": "2026-12-11T02:11:42Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -118,13 +118,13 @@
       "id": 1174820787,
       "full_name": "karpathy/autoresearch",
       "description": "AI agents running research on single-GPU nanochat training automatically",
-      "stars": 101885,
-      "forks": 13926,
+      "stars": 101909,
+      "forks": 13924,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/karpathy/autoresearch",
       "created_at": "2026-03-06T22:00:43Z",
-      "updated_at": "2026-12-10T16:48:02Z",
+      "updated_at": "2026-12-11T02:14:32Z",
       "category": "general",
       "categories": [
         "general"
@@ -138,8 +138,8 @@
       "id": 979115477,
       "full_name": "bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "stars": 86344,
-      "forks": 12226,
+      "stars": 86353,
+      "forks": 12229,
       "language": "Python",
       "topics": [
         "agent",
@@ -163,7 +163,7 @@
       ],
       "url": "https://github.com/bytedance/deer-flow",
       "created_at": "2025-05-07T02:50:19Z",
-      "updated_at": "2026-12-10T15:45:48Z",
+      "updated_at": "2026-12-11T02:32:09Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -178,8 +178,8 @@
       "id": 1140843380,
       "full_name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "stars": 83126,
-      "forks": 7547,
+      "stars": 83270,
+      "forks": 7556,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -205,7 +205,7 @@
       ],
       "url": "https://github.com/mvanhorn/last30days-skill",
       "created_at": "2026-01-23T20:37:37Z",
-      "updated_at": "2026-12-10T16:49:09Z",
+      "updated_at": "2026-12-11T02:25:09Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -220,7 +220,7 @@
       "id": 1167300963,
       "full_name": "Imbad0202/academic-research-skills",
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
-      "stars": 60362,
+      "stars": 60391,
       "forks": 4579,
       "language": "Python",
       "topics": [
@@ -235,7 +235,7 @@
       ],
       "url": "https://github.com/Imbad0202/academic-research-skills",
       "created_at": "2026-02-26T06:31:01Z",
-      "updated_at": "2026-12-10T16:32:07Z",
+      "updated_at": "2026-12-11T02:09:21Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -249,8 +249,8 @@
       "id": 287463830,
       "full_name": "microsoft/qlib",
       "description": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.",
-      "stars": 50972,
-      "forks": 8048,
+      "stars": 50977,
+      "forks": 8051,
       "language": "Python",
       "topics": [
         "algorithmic-trading",
@@ -274,7 +274,7 @@
       ],
       "url": "https://github.com/microsoft/qlib",
       "created_at": "2020-08-14T06:46:00Z",
-      "updated_at": "2026-12-10T15:46:16Z",
+      "updated_at": "2026-12-11T02:20:03Z",
       "category": "literature",
       "categories": [
         "literature",
@@ -291,7 +291,7 @@
       "id": 822604462,
       "full_name": "666ghj/BettaFish",
       "description": "微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。",
-      "stars": 42909,
+      "stars": 42913,
       "forks": 7665,
       "language": "Python",
       "topics": [
@@ -308,7 +308,7 @@
       ],
       "url": "https://github.com/666ghj/BettaFish",
       "created_at": "2024-07-01T13:11:38Z",
-      "updated_at": "2026-12-10T15:52:13Z",
+      "updated_at": "2026-12-11T01:56:40Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -356,7 +356,7 @@
       "id": 396569538,
       "full_name": "khoj-ai/khoj",
       "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
-      "stars": 38411,
+      "stars": 38417,
       "forks": 2590,
       "language": "Python",
       "topics": [
@@ -383,7 +383,7 @@
       ],
       "url": "https://github.com/khoj-ai/khoj",
       "created_at": "2021-08-16T01:48:44Z",
-      "updated_at": "2026-12-10T14:09:28Z",
+      "updated_at": "2026-12-11T01:35:36Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -399,13 +399,13 @@
       "id": 1145786318,
       "full_name": "Leey21/awesome-ai-research-writing",
       "description": "Elevate your AI research writing, no more tedious polishing ✨ ",
-      "stars": 36679,
+      "stars": 36681,
       "forks": 2557,
       "language": "",
       "topics": [],
       "url": "https://github.com/Leey21/awesome-ai-research-writing",
       "created_at": "2026-01-30T07:59:30Z",
-      "updated_at": "2026-12-10T15:45:40Z",
+      "updated_at": "2026-12-11T01:47:07Z",
       "category": "general",
       "categories": [
         "general"
@@ -418,7 +418,7 @@
       "id": 776854298,
       "full_name": "stanford-oval/storm",
       "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
-      "stars": 32039,
+      "stars": 32040,
       "forks": 3032,
       "language": "Python",
       "topics": [
@@ -434,7 +434,7 @@
       ],
       "url": "https://github.com/stanford-oval/storm",
       "created_at": "2024-03-24T16:23:39Z",
-      "updated_at": "2026-12-10T11:47:18Z",
+      "updated_at": "2026-12-11T02:19:08Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -448,8 +448,8 @@
       "id": 1079084637,
       "full_name": "alirezarezvani/claude-skills",
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
-      "stars": 31146,
-      "forks": 4288,
+      "stars": 31156,
+      "forks": 4292,
       "language": "Python",
       "topics": [
         "agent-plugins",
@@ -475,7 +475,7 @@
       ],
       "url": "https://github.com/alirezarezvani/claude-skills",
       "created_at": "2025-10-19T04:04:05Z",
-      "updated_at": "2026-12-10T16:08:58Z",
+      "updated_at": "2026-12-11T02:27:47Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -490,8 +490,8 @@
       "id": 639835356,
       "full_name": "assafelovic/gpt-researcher",
       "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-      "stars": 31132,
-      "forks": 4313,
+      "stars": 31137,
+      "forks": 4315,
       "language": "Python",
       "topics": [
         "agent",
@@ -508,7 +508,7 @@
       ],
       "url": "https://github.com/assafelovic/gpt-researcher",
       "created_at": "2023-05-12T10:33:54Z",
-      "updated_at": "2026-12-10T15:34:26Z",
+      "updated_at": "2026-12-10T23:14:24Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -522,13 +522,13 @@
       "id": 1076426995,
       "full_name": "virattt/dexter",
       "description": "An autonomous agent for deep financial research",
-      "stars": 28072,
-      "forks": 3470,
+      "stars": 28073,
+      "forks": 3471,
       "language": "TypeScript",
       "topics": [],
       "url": "https://github.com/virattt/dexter",
       "created_at": "2025-10-14T21:02:00Z",
-      "updated_at": "2026-12-10T12:26:13Z",
+      "updated_at": "2026-12-11T00:49:36Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -582,13 +582,13 @@
       "id": 669727723,
       "full_name": "joonspk-research/generative_agents",
       "description": "Generative Agents: Interactive Simulacra of Human Behavior",
-      "stars": 22473,
+      "stars": 22476,
       "forks": 3142,
       "language": "",
       "topics": [],
       "url": "https://github.com/joonspk-research/generative_agents",
       "created_at": "2023-07-23T08:26:49Z",
-      "updated_at": "2026-12-10T14:46:43Z",
+      "updated_at": "2026-12-10T21:56:20Z",
       "category": "general",
       "categories": [
         "general"
@@ -601,8 +601,8 @@
       "id": 1177608268,
       "full_name": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
-      "stars": 20695,
-      "forks": 1647,
+      "stars": 20706,
+      "forks": 1648,
       "language": "Python",
       "topics": [
         "ai-research",
@@ -628,7 +628,7 @@
       ],
       "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
       "created_at": "2026-03-10T07:31:45Z",
-      "updated_at": "2026-12-10T15:14:10Z",
+      "updated_at": "2026-12-11T00:39:16Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -645,7 +645,7 @@
       "id": 914316754,
       "full_name": "Alibaba-NLP/DeepResearch",
       "description": "Tongyi Deep Research, the Leading Open-source Deep Research Agent",
-      "stars": 20212,
+      "stars": 20213,
       "forks": 1543,
       "language": "Python",
       "topics": [
@@ -661,7 +661,7 @@
       ],
       "url": "https://github.com/Alibaba-NLP/DeepResearch",
       "created_at": "2025-01-09T11:07:35Z",
-      "updated_at": "2026-12-10T15:49:33Z",
+      "updated_at": "2026-12-10T20:51:25Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -675,7 +675,7 @@
       "id": 926861272,
       "full_name": "dzhng/deep-research",
       "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.",
-      "stars": 19984,
+      "stars": 19985,
       "forks": 2009,
       "language": "TypeScript",
       "topics": [
@@ -687,7 +687,7 @@
       ],
       "url": "https://github.com/dzhng/deep-research",
       "created_at": "2025-02-04T01:27:56Z",
-      "updated_at": "2026-12-10T13:42:29Z",
+      "updated_at": "2026-12-10T17:20:33Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -702,8 +702,8 @@
       "id": 596516907,
       "full_name": "arc53/DocsGPT",
       "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
-      "stars": 18412,
-      "forks": 2288,
+      "stars": 18414,
+      "forks": 2287,
       "language": "Python",
       "topics": [
         "agent-builder",
@@ -729,7 +729,7 @@
       ],
       "url": "https://github.com/arc53/DocsGPT",
       "created_at": "2023-02-02T11:03:23Z",
-      "updated_at": "2026-12-10T13:02:29Z",
+      "updated_at": "2026-12-10T17:29:14Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -744,7 +744,7 @@
       "id": 1203777920,
       "full_name": "xbtlin/ai-berkshire",
       "description": "AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| AI-era Berkshire: a value investing research framework built for Claude Code / Codex. 4 masters' methodologies + multi-agent adversarial analysis.",
-      "stars": 17412,
+      "stars": 17415,
       "forks": 2564,
       "language": "HTML",
       "topics": [
@@ -771,7 +771,7 @@
       ],
       "url": "https://github.com/xbtlin/ai-berkshire",
       "created_at": "2026-04-07T11:19:51Z",
-      "updated_at": "2026-12-10T14:25:27Z",
+      "updated_at": "2026-12-10T23:58:13Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -816,8 +816,8 @@
       "id": 1220899692,
       "full_name": "Imbad0202/academic-research-skills-codex",
       "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
-      "stars": 15695,
-      "forks": 672,
+      "stars": 15700,
+      "forks": 673,
       "language": "Python",
       "topics": [
         "academic-pipeline",
@@ -833,7 +833,7 @@
       ],
       "url": "https://github.com/Imbad0202/academic-research-skills-codex",
       "created_at": "2026-04-25T13:39:58Z",
-      "updated_at": "2026-12-10T15:34:21Z",
+      "updated_at": "2026-12-11T01:45:23Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -848,8 +848,8 @@
       "id": 781261349,
       "full_name": "microsoft/RD-Agent",
       "description": "Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report",
-      "stars": 15694,
-      "forks": 2107,
+      "stars": 15696,
+      "forks": 2109,
       "language": "Python",
       "topics": [
         "agent",
@@ -863,7 +863,7 @@
       ],
       "url": "https://github.com/microsoft/RD-Agent",
       "created_at": "2024-04-03T03:39:33Z",
-      "updated_at": "2026-12-10T15:26:54Z",
+      "updated_at": "2026-12-10T21:31:45Z",
       "category": "general",
       "categories": [
         "general"
@@ -876,13 +876,13 @@
       "id": 165826654,
       "full_name": "google-deepmind/deepmind-research",
       "description": "This repository contains implementations and illustrative code to accompany DeepMind publications",
-      "stars": 15357,
+      "stars": 15358,
       "forks": 2922,
       "language": "Jupyter Notebook",
       "topics": [],
       "url": "https://github.com/google-deepmind/deepmind-research",
       "created_at": "2019-01-15T09:54:13Z",
-      "updated_at": "2026-12-10T14:28:40Z",
+      "updated_at": "2026-12-10T18:37:44Z",
       "category": "general",
       "categories": [
         "general"
@@ -896,8 +896,8 @@
       "id": 1088558237,
       "full_name": "Orchestra-Research/AI-Research-SKILLs",
       "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
-      "stars": 15159,
-      "forks": 1044,
+      "stars": 15164,
+      "forks": 1045,
       "language": "TeX",
       "topics": [
         "ai",
@@ -917,7 +917,7 @@
       ],
       "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "created_at": "2025-11-03T06:13:06Z",
-      "updated_at": "2026-12-10T16:33:53Z",
+      "updated_at": "2026-12-11T01:49:19Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -931,8 +931,8 @@
       "id": 1182108611,
       "full_name": "aiming-lab/AutoResearchClaw",
       "description": "Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞",
-      "stars": 15062,
-      "forks": 1733,
+      "stars": 15063,
+      "forks": 1734,
       "language": "Python",
       "topics": [
         "autonomous-research",
@@ -947,7 +947,7 @@
       ],
       "url": "https://github.com/aiming-lab/AutoResearchClaw",
       "created_at": "2026-03-15T03:38:49Z",
-      "updated_at": "2026-12-10T14:47:16Z",
+      "updated_at": "2026-12-10T22:17:04Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -962,7 +962,7 @@
       "id": 1214785164,
       "full_name": "HKUSTDial/Supervisor-Skills",
       "description": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
-      "stars": 14641,
+      "stars": 14647,
       "forks": 871,
       "language": "Python",
       "topics": [
@@ -977,7 +977,7 @@
       ],
       "url": "https://github.com/HKUSTDial/Supervisor-Skills",
       "created_at": "2026-04-19T03:33:02Z",
-      "updated_at": "2026-12-10T16:32:49Z",
+      "updated_at": "2026-12-11T01:16:42Z",
       "category": "general",
       "categories": [
         "general"
@@ -990,8 +990,8 @@
       "id": 1017550802,
       "full_name": "0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "stars": 14343,
-      "forks": 3013,
+      "stars": 14352,
+      "forks": 3015,
       "language": "Python",
       "topics": [
         "0x4m4",
@@ -1017,7 +1017,7 @@
       ],
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "created_at": "2025-07-10T17:53:18Z",
-      "updated_at": "2026-12-10T16:41:53Z",
+      "updated_at": "2026-12-11T02:25:11Z",
       "category": "general",
       "categories": [
         "general"
@@ -1030,7 +1030,7 @@
       "id": 1124295269,
       "full_name": "OpenByteInc/QuantDinger",
       "description": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
-      "stars": 14314,
+      "stars": 14316,
       "forks": 2927,
       "language": "Python",
       "topics": [
@@ -1057,7 +1057,7 @@
       ],
       "url": "https://github.com/OpenByteInc/QuantDinger",
       "created_at": "2025-12-28T18:39:26Z",
-      "updated_at": "2026-12-10T16:36:48Z",
+      "updated_at": "2026-12-10T18:54:05Z",
       "category": "literature",
       "categories": [
         "literature",
@@ -1073,13 +1073,13 @@
       "id": 891642747,
       "full_name": "langchain-ai/open_deep_research",
       "description": "",
-      "stars": 12676,
-      "forks": 1880,
+      "stars": 12675,
+      "forks": 1879,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/langchain-ai/open_deep_research",
       "created_at": "2024-11-20T17:37:22Z",
-      "updated_at": "2026-12-09T17:25:18Z",
+      "updated_at": "2026-12-10T21:42:51Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -1130,7 +1130,7 @@
       "full_name": "sanbuphy/learn-coding-agent",
       "description": "Research on Coding Agents",
       "stars": 12324,
-      "forks": 19235,
+      "forks": 19234,
       "language": "",
       "topics": [],
       "url": "https://github.com/sanbuphy/learn-coding-agent",
@@ -1148,7 +1148,7 @@
       "id": 1350323171,
       "full_name": "LAMDA-NeSy/Research-Starter-Kit",
       "description": "从0开始，掌握做科研、写论文的基本流程。",
-      "stars": 10917,
+      "stars": 10923,
       "forks": 415,
       "language": "",
       "topics": [
@@ -1162,7 +1162,7 @@
       ],
       "url": "https://github.com/LAMDA-NeSy/Research-Starter-Kit",
       "created_at": "2026-08-29T06:04:35Z",
-      "updated_at": "2026-12-10T15:49:33Z",
+      "updated_at": "2026-12-11T02:22:05Z",
       "category": "general",
       "categories": [
         "general"
@@ -1175,7 +1175,7 @@
       "id": 1186559664,
       "full_name": "Companion-Inc/feynman",
       "description": "The open source AI research agent.",
-      "stars": 10196,
+      "stars": 10198,
       "forks": 1114,
       "language": "TypeScript",
       "topics": [
@@ -1188,7 +1188,7 @@
       ],
       "url": "https://github.com/Companion-Inc/feynman",
       "created_at": "2026-03-19T18:53:05Z",
-      "updated_at": "2026-12-10T15:37:36Z",
+      "updated_at": "2026-12-11T01:06:07Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -1231,8 +1231,8 @@
       "id": 929868765,
       "full_name": "LearningCircuit/local-deep-research",
       "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
-      "stars": 9772,
-      "forks": 985,
+      "stars": 9774,
+      "forks": 987,
       "language": "Python",
       "topics": [
         "academia",
@@ -1258,7 +1258,7 @@
       ],
       "url": "https://github.com/LearningCircuit/local-deep-research",
       "created_at": "2025-02-09T15:41:32Z",
-      "updated_at": "2026-12-10T15:25:16Z",
+      "updated_at": "2026-12-10T23:26:45Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -1273,13 +1273,13 @@
       "id": 898736877,
       "full_name": "langchain-ai/local-deep-researcher",
       "description": "Fully local web research and report writing assistant",
-      "stars": 9446,
+      "stars": 9447,
       "forks": 982,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/langchain-ai/local-deep-researcher",
       "created_at": "2024-12-04T23:57:20Z",
-      "updated_at": "2026-12-10T11:41:16Z",
+      "updated_at": "2026-12-11T02:15:54Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -1336,7 +1336,7 @@
       "id": 1261571908,
       "full_name": "ScrapeCreators/social-media-research-skills",
       "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
-      "stars": 9244,
+      "stars": 9264,
       "forks": 370,
       "language": "Python",
       "topics": [
@@ -1355,7 +1355,7 @@
       ],
       "url": "https://github.com/ScrapeCreators/social-media-research-skills",
       "created_at": "2026-06-06T21:47:43Z",
-      "updated_at": "2026-12-10T16:40:05Z",
+      "updated_at": "2026-12-11T01:50:53Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -1372,13 +1372,13 @@
       "id": 1261663145,
       "full_name": "alphaXiv/OpenResearch",
       "description": "Turn your coding agents into research agents",
-      "stars": 8761,
-      "forks": 636,
+      "stars": 8762,
+      "forks": 637,
       "language": "Rust",
       "topics": [],
       "url": "https://github.com/alphaXiv/OpenResearch",
       "created_at": "2026-06-07T01:51:39Z",
-      "updated_at": "2026-12-10T15:36:30Z",
+      "updated_at": "2026-12-11T02:25:13Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -1391,13 +1391,13 @@
       "id": 1179229480,
       "full_name": "davebcn87/pi-autoresearch",
       "description": "Autonomous experiment loop extension for pi",
-      "stars": 8542,
+      "stars": 8545,
       "forks": 484,
       "language": "JavaScript",
       "topics": [],
       "url": "https://github.com/davebcn87/pi-autoresearch",
       "created_at": "2026-03-11T20:25:53Z",
-      "updated_at": "2026-12-10T11:13:38Z",
+      "updated_at": "2026-12-11T00:46:49Z",
       "category": "general",
       "categories": [
         "general"
@@ -1411,7 +1411,7 @@
       "id": 1033873680,
       "full_name": "MiroMindAI/MiroThinker",
       "description": "MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.",
-      "stars": 8465,
+      "stars": 8466,
       "forks": 650,
       "language": "Python",
       "topics": [
@@ -1428,7 +1428,7 @@
       ],
       "url": "https://github.com/MiroMindAI/MiroThinker",
       "created_at": "2025-08-07T13:32:12Z",
-      "updated_at": "2026-12-10T00:31:22Z",
+      "updated_at": "2026-12-10T23:44:38Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -1444,7 +1444,7 @@
       "id": 929200745,
       "full_name": "zilliztech/deep-searcher",
       "description": "Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.",
-      "stars": 8420,
+      "stars": 8421,
       "forks": 826,
       "language": "Python",
       "topics": [
@@ -1468,7 +1468,7 @@
       ],
       "url": "https://github.com/zilliztech/deep-searcher",
       "created_at": "2025-02-08T02:07:05Z",
-      "updated_at": "2026-12-10T05:37:49Z",
+      "updated_at": "2026-12-10T21:29:51Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -1483,7 +1483,7 @@
       "id": 754064451,
       "full_name": "VAST-AI-Research/TripoSR",
       "description": "TripoSR: Fast 3D Object Reconstruction from a Single Image",
-      "stars": 7638,
+      "stars": 7640,
       "forks": 992,
       "language": "Python",
       "topics": [
@@ -1495,7 +1495,7 @@
       ],
       "url": "https://github.com/VAST-AI-Research/TripoSR",
       "created_at": "2024-02-07T10:31:04Z",
-      "updated_at": "2026-12-10T14:53:12Z",
+      "updated_at": "2026-12-11T00:18:53Z",
       "category": "general",
       "categories": [
         "general"
@@ -1505,31 +1505,11 @@
       ]
     },
     {
-      "id": 1161025758,
-      "full_name": "TraderAlice/OpenAlice",
-      "description": "Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit.",
-      "stars": 7550,
-      "forks": 1183,
-      "language": "TypeScript",
-      "topics": [],
-      "url": "https://github.com/TraderAlice/OpenAlice",
-      "created_at": "2026-02-18T16:42:55Z",
-      "updated_at": "2026-12-10T07:26:09Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "金融数据",
-        "自主代理"
-      ]
-    },
-    {
       "id": 1226691771,
       "full_name": "google-research/paper-orchestra",
       "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
-      "stars": 7501,
-      "forks": 890,
+      "stars": 7562,
+      "forks": 902,
       "language": "Python",
       "topics": [
         "ai-research-assistant",
@@ -1537,13 +1517,33 @@
       ],
       "url": "https://github.com/google-research/paper-orchestra",
       "created_at": "2026-05-01T18:07:52Z",
-      "updated_at": "2026-12-10T16:37:53Z",
+      "updated_at": "2026-12-11T02:31:35Z",
       "category": "literature",
       "categories": [
         "literature"
       ],
       "use_cases": [
         "学术文献",
+        "自主代理"
+      ]
+    },
+    {
+      "id": 1161025758,
+      "full_name": "TraderAlice/OpenAlice",
+      "description": "Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit.",
+      "stars": 7549,
+      "forks": 1184,
+      "language": "TypeScript",
+      "topics": [],
+      "url": "https://github.com/TraderAlice/OpenAlice",
+      "created_at": "2026-02-18T16:42:55Z",
+      "updated_at": "2026-12-11T00:41:32Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "金融数据",
         "自主代理"
       ]
     },
@@ -1575,7 +1575,7 @@
       "id": 1209268581,
       "full_name": "alchaincyf/darwin-skill",
       "description": "达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.",
-      "stars": 7262,
+      "stars": 7263,
       "forks": 740,
       "language": "HTML",
       "topics": [
@@ -1596,7 +1596,7 @@
       ],
       "url": "https://github.com/alchaincyf/darwin-skill",
       "created_at": "2026-04-13T08:57:49Z",
-      "updated_at": "2026-12-10T15:19:07Z",
+      "updated_at": "2026-12-10T18:38:01Z",
       "category": "general",
       "categories": [
         "general"
@@ -1610,7 +1610,7 @@
       "id": 1180917769,
       "full_name": "uditgoenka/autoresearch",
       "description": "Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever.",
-      "stars": 6924,
+      "stars": 6926,
       "forks": 495,
       "language": "Shell",
       "topics": [
@@ -1626,7 +1626,7 @@
       ],
       "url": "https://github.com/uditgoenka/autoresearch",
       "created_at": "2026-03-13T14:51:54Z",
-      "updated_at": "2026-12-10T13:59:52Z",
+      "updated_at": "2026-12-11T02:00:06Z",
       "category": "general",
       "categories": [
         "general"
@@ -1672,13 +1672,13 @@
       "id": 1241325722,
       "full_name": "WUBING2023/PaperSpine",
       "description": "Open-source AI for Science Skill for research agents. Review literature, run analyses, make scientific figures, and deliver editable papers from chat.",
-      "stars": 6557,
+      "stars": 6559,
       "forks": 261,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/WUBING2023/PaperSpine",
       "created_at": "2026-05-17T08:37:31Z",
-      "updated_at": "2026-12-10T15:57:53Z",
+      "updated_at": "2026-12-11T02:04:41Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -1694,7 +1694,7 @@
       "id": 1245699721,
       "full_name": "KunAgent/Kun",
       "description": "Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI.",
-      "stars": 6397,
+      "stars": 6399,
       "forks": 599,
       "language": "TypeScript",
       "topics": [
@@ -1720,7 +1720,7 @@
       ],
       "url": "https://github.com/KunAgent/Kun",
       "created_at": "2026-05-21T13:22:06Z",
-      "updated_at": "2026-12-09T22:40:43Z",
+      "updated_at": "2026-12-10T17:58:11Z",
       "category": "general",
       "categories": [
         "general"
@@ -1733,13 +1733,13 @@
       "id": 926639724,
       "full_name": "nickscamara/open-deep-research",
       "description": "An open source deep research clone. AI Agent that reasons large amounts of web data extracted with Firecrawl",
-      "stars": 6312,
+      "stars": 6313,
       "forks": 734,
       "language": "TypeScript",
       "topics": [],
       "url": "https://github.com/nickscamara/open-deep-research",
       "created_at": "2025-02-03T16:02:40Z",
-      "updated_at": "2026-12-10T07:36:08Z",
+      "updated_at": "2026-12-10T21:29:05Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -1792,8 +1792,8 @@
       "id": 1189234446,
       "full_name": "0xNyk/awesome-hermes-agent",
       "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
-      "stars": 6150,
-      "forks": 463,
+      "stars": 6149,
+      "forks": 462,
       "language": "",
       "topics": [
         "agent-skills",
@@ -1809,7 +1809,7 @@
       ],
       "url": "https://github.com/0xNyk/awesome-hermes-agent",
       "created_at": "2026-03-23T05:34:37Z",
-      "updated_at": "2026-12-10T14:03:47Z",
+      "updated_at": "2026-12-11T01:39:04Z",
       "category": "general",
       "categories": [
         "general"
@@ -1865,7 +1865,7 @@
       "id": 1332823511,
       "full_name": "Appllama/appllama-skills",
       "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-      "stars": 5900,
+      "stars": 5931,
       "forks": 298,
       "language": "",
       "topics": [
@@ -1891,7 +1891,7 @@
       ],
       "url": "https://github.com/Appllama/appllama-skills",
       "created_at": "2026-08-13T07:19:54Z",
-      "updated_at": "2026-12-10T16:24:09Z",
+      "updated_at": "2026-12-11T02:23:37Z",
       "category": "general",
       "categories": [
         "general"
@@ -1905,8 +1905,8 @@
       "id": 1190557545,
       "full_name": "eugeniughelbur/obsidian-second-brain",
       "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
-      "stars": 5634,
-      "forks": 681,
+      "stars": 5637,
+      "forks": 683,
       "language": "Python",
       "topics": [
         "agent-memory",
@@ -1932,7 +1932,7 @@
       ],
       "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
       "created_at": "2026-03-24T11:58:12Z",
-      "updated_at": "2026-12-10T16:40:31Z",
+      "updated_at": "2026-12-10T22:27:31Z",
       "category": "knowledge_base",
       "categories": [
         "knowledge_base"
@@ -1987,6 +1987,46 @@
       ]
     },
     {
+      "id": 1038201582,
+      "full_name": "darkzOGx/youtube-automation-agent",
+      "description": "🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.",
+      "stars": 5587,
+      "forks": 1772,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "automation",
+        "content-automation",
+        "content-creation",
+        "content-strategy",
+        "google-gemini",
+        "javascript",
+        "nodejs",
+        "openai",
+        "self-hosted",
+        "seo-optimization",
+        "social-media-automation",
+        "thumbnail-generator",
+        "video-generation",
+        "youtube-api",
+        "youtube-automation",
+        "youtube-bot",
+        "youtube-channel",
+        "youtube-shorts",
+        "youtube-uploader"
+      ],
+      "url": "https://github.com/darkzOGx/youtube-automation-agent",
+      "created_at": "2025-08-14T19:35:56Z",
+      "updated_at": "2026-12-10T23:48:37Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 1208642537,
       "full_name": "KnockOutEZ/wigolo",
       "description": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
@@ -2028,50 +2068,10 @@
       ]
     },
     {
-      "id": 1038201582,
-      "full_name": "darkzOGx/youtube-automation-agent",
-      "description": "🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.",
-      "stars": 5580,
-      "forks": 1772,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agents",
-        "automation",
-        "content-automation",
-        "content-creation",
-        "content-strategy",
-        "google-gemini",
-        "javascript",
-        "nodejs",
-        "openai",
-        "self-hosted",
-        "seo-optimization",
-        "social-media-automation",
-        "thumbnail-generator",
-        "video-generation",
-        "youtube-api",
-        "youtube-automation",
-        "youtube-bot",
-        "youtube-channel",
-        "youtube-shorts",
-        "youtube-uploader"
-      ],
-      "url": "https://github.com/darkzOGx/youtube-automation-agent",
-      "created_at": "2025-08-14T19:35:56Z",
-      "updated_at": "2026-12-10T16:23:44Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
-      ]
-    },
-    {
       "id": 1200204014,
       "full_name": "brycewang-stanford/Auto-Empirical-Research-Skills",
       "description": "🔬 A curated collection of 23,000+ agent skills for reproducible empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖 8 大社会科学学科的可复现实证研究，支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
-      "stars": 5543,
+      "stars": 5544,
       "forks": 614,
       "language": "Stata",
       "topics": [
@@ -2096,7 +2096,7 @@
       ],
       "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
       "created_at": "2026-04-03T06:31:20Z",
-      "updated_at": "2026-12-10T15:32:43Z",
+      "updated_at": "2026-12-11T02:23:40Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -2111,7 +2111,7 @@
       "id": 1168792019,
       "full_name": "wdcpclover/ai4paper",
       "description": "Zotero AI 插件 | Zotero PDF 全文对照翻译 · 期刊分区显示 · AI 精读与综述写作 (Zotero 7–10)",
-      "stars": 5429,
+      "stars": 5430,
       "forks": 70,
       "language": "HTML",
       "topics": [
@@ -2138,7 +2138,7 @@
       ],
       "url": "https://github.com/wdcpclover/ai4paper",
       "created_at": "2026-02-27T19:59:28Z",
-      "updated_at": "2026-12-10T13:53:53Z",
+      "updated_at": "2026-12-10T19:33:46Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -2151,7 +2151,7 @@
       "id": 1206357666,
       "full_name": "jordan-gibbs/hyperresearch",
       "description": "Convert Claude Code or Codex into the most intelligent Deep Research Agent. Collect, search, and synthesize web research into a persistent, searchable wiki that builds on itself. Hosted API + MCP: hyperresearch.ai",
-      "stars": 5311,
+      "stars": 5314,
       "forks": 538,
       "language": "Python",
       "topics": [
@@ -2172,7 +2172,7 @@
       ],
       "url": "https://github.com/jordan-gibbs/hyperresearch",
       "created_at": "2026-04-09T20:46:46Z",
-      "updated_at": "2026-12-10T15:55:12Z",
+      "updated_at": "2026-12-11T01:03:06Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -2190,7 +2190,7 @@
       "full_name": "jina-ai/node-DeepResearch",
       "description": "Keep searching, reading webpages, reasoning until it finds the answer (or exceeding the token budget)",
       "stars": 5266,
-      "forks": 465,
+      "forks": 466,
       "language": "TypeScript",
       "topics": [
         "deepresearch",
@@ -2211,7 +2211,7 @@
       "id": 1204451436,
       "full_name": "alchaincyf/hermes-agent-orange-book",
       "description": "Hermes Agent 从入门到精通 · 橙皮书系列 · Nous Research 开源 AI Agent 框架实战指南",
-      "stars": 5109,
+      "stars": 5111,
       "forks": 501,
       "language": "Python",
       "topics": [
@@ -2228,54 +2228,13 @@
       ],
       "url": "https://github.com/alchaincyf/hermes-agent-orange-book",
       "created_at": "2026-04-08T02:49:02Z",
-      "updated_at": "2026-12-10T06:36:22Z",
+      "updated_at": "2026-12-11T00:18:13Z",
       "category": "general",
       "categories": [
         "general"
       ],
       "use_cases": [
         "自主代理"
-      ]
-    },
-    {
-      "id": 1287804060,
-      "full_name": "aipoch/open-science",
-      "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
-      "stars": 5045,
-      "forks": 539,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-for-science",
-        "ai-research",
-        "ai-research-workbench",
-        "ai-workbench",
-        "desktop-app",
-        "local-first",
-        "mcp",
-        "model-agnostic",
-        "open-science",
-        "open-source",
-        "reproducible-research",
-        "research-tools",
-        "science",
-        "science-agent",
-        "science-package",
-        "scientific-ai",
-        "scientific-computing",
-        "scientific-research"
-      ],
-      "url": "https://github.com/aipoch/open-science",
-      "created_at": "2026-07-03T02:50:10Z",
-      "updated_at": "2026-12-10T13:32:12Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "实验自动化"
       ]
     },
     {
@@ -2308,10 +2267,51 @@
       ]
     },
     {
+      "id": 1287804060,
+      "full_name": "aipoch/open-science",
+      "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
+      "stars": 4959,
+      "forks": 539,
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-for-science",
+        "ai-research",
+        "ai-research-workbench",
+        "ai-workbench",
+        "desktop-app",
+        "local-first",
+        "mcp",
+        "model-agnostic",
+        "open-science",
+        "open-source",
+        "reproducible-research",
+        "research-tools",
+        "science",
+        "science-agent",
+        "science-package",
+        "scientific-ai",
+        "scientific-computing",
+        "scientific-research"
+      ],
+      "url": "https://github.com/aipoch/open-science",
+      "created_at": "2026-07-03T02:50:10Z",
+      "updated_at": "2026-12-10T23:41:31Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "实验自动化"
+      ]
+    },
+    {
       "id": 1263497845,
       "full_name": "Hithink-Tech-Org/Financial-API",
       "description": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative research and application development.",
-      "stars": 4874,
+      "stars": 4875,
       "forks": 447,
       "language": "HTML",
       "topics": [
@@ -2328,7 +2328,7 @@
       ],
       "url": "https://github.com/Hithink-Tech-Org/Financial-API",
       "created_at": "2026-06-09T02:28:17Z",
-      "updated_at": "2026-12-10T16:05:05Z",
+      "updated_at": "2026-12-10T17:49:40Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -2342,7 +2342,7 @@
       "id": 1074218324,
       "full_name": "ruc-datalab/DeepAnalyze",
       "description": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！",
-      "stars": 4872,
+      "stars": 4873,
       "forks": 756,
       "language": "Python",
       "topics": [
@@ -2369,7 +2369,7 @@
       ],
       "url": "https://github.com/ruc-datalab/DeepAnalyze",
       "created_at": "2025-10-11T11:19:21Z",
-      "updated_at": "2026-12-10T14:14:15Z",
+      "updated_at": "2026-12-11T02:17:42Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -2384,7 +2384,7 @@
       "full_name": "u14app/deep-research",
       "description": "Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP server.",
       "stars": 4696,
-      "forks": 1051,
+      "forks": 1050,
       "language": "JavaScript",
       "topics": [
         "anthropic",
@@ -2413,8 +2413,8 @@
       "id": 1329272295,
       "full_name": "Leonxlnx/unlazy",
       "description": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.",
-      "stars": 4604,
-      "forks": 372,
+      "stars": 4605,
+      "forks": 373,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -2427,7 +2427,7 @@
       ],
       "url": "https://github.com/Leonxlnx/unlazy",
       "created_at": "2026-08-09T23:39:12Z",
-      "updated_at": "2026-12-10T12:46:32Z",
+      "updated_at": "2026-12-11T01:31:14Z",
       "category": "general",
       "categories": [
         "general"
@@ -2441,7 +2441,7 @@
       "id": 674153903,
       "full_name": "modelscope/ms-agent",
       "description": "MS-Agent: a lightweight framework to empower agentic execution of complex tasks",
-      "stars": 4442,
+      "stars": 4443,
       "forks": 549,
       "language": "Python",
       "topics": [
@@ -2454,7 +2454,7 @@
       ],
       "url": "https://github.com/modelscope/ms-agent",
       "created_at": "2023-08-03T09:06:03Z",
-      "updated_at": "2026-12-07T04:58:03Z",
+      "updated_at": "2026-12-10T18:18:55Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -2519,7 +2519,7 @@
       "id": 1237174940,
       "full_name": "simonlin1212/TradingAgents-astock",
       "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。",
-      "stars": 4203,
+      "stars": 4204,
       "forks": 1043,
       "language": "Python",
       "topics": [
@@ -2538,7 +2538,7 @@
       ],
       "url": "https://github.com/simonlin1212/TradingAgents-astock",
       "created_at": "2026-05-13T00:22:30Z",
-      "updated_at": "2026-12-10T15:32:07Z",
+      "updated_at": "2026-12-11T02:30:21Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -2552,7 +2552,7 @@
       "id": 944080744,
       "full_name": "pipeshub-ai/pipeshub-ai",
       "description": "The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.",
-      "stars": 4197,
+      "stars": 4198,
       "forks": 708,
       "language": "Python",
       "topics": [
@@ -2579,7 +2579,7 @@
       ],
       "url": "https://github.com/pipeshub-ai/pipeshub-ai",
       "created_at": "2025-03-06T18:51:10Z",
-      "updated_at": "2026-12-10T15:47:02Z",
+      "updated_at": "2026-12-10T17:58:52Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -2594,13 +2594,13 @@
       "id": 1053373003,
       "full_name": "jmiao24/Paper2Agent",
       "description": "Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents.",
-      "stars": 4184,
+      "stars": 4186,
       "forks": 624,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/jmiao24/Paper2Agent",
       "created_at": "2025-09-09T11:06:50Z",
-      "updated_at": "2026-12-10T03:23:36Z",
+      "updated_at": "2026-12-11T02:31:38Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -2615,13 +2615,13 @@
       "id": 1078171437,
       "full_name": "gadievron/raptor",
       "description": "Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configure the agent for adversarial thinking, and perform research or attack/defense operations.",
-      "stars": 4112,
-      "forks": 637,
+      "stars": 4113,
+      "forks": 638,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/gadievron/raptor",
       "created_at": "2025-10-17T10:10:40Z",
-      "updated_at": "2026-12-10T10:24:02Z",
+      "updated_at": "2026-12-11T00:51:52Z",
       "category": "general",
       "categories": [
         "general"
@@ -2667,13 +2667,13 @@
       "id": 1354887280,
       "full_name": "NVlabs/SoL-Pi",
       "description": "SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses",
-      "stars": 3728,
+      "stars": 3729,
       "forks": 306,
       "language": "TypeScript",
       "topics": [],
       "url": "https://github.com/NVlabs/SoL-Pi",
       "created_at": "2026-09-02T14:48:47Z",
-      "updated_at": "2026-12-10T12:43:34Z",
+      "updated_at": "2026-12-10T21:48:29Z",
       "category": "general",
       "categories": [
         "general"
@@ -2686,7 +2686,7 @@
       "id": 1175316550,
       "full_name": "Owl-Listener/designer-skills",
       "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
-      "stars": 3668,
+      "stars": 3671,
       "forks": 471,
       "language": "Markdown",
       "topics": [
@@ -2703,7 +2703,7 @@
       ],
       "url": "https://github.com/Owl-Listener/designer-skills",
       "created_at": "2026-03-07T14:45:45Z",
-      "updated_at": "2026-12-10T14:12:56Z",
+      "updated_at": "2026-12-10T23:30:21Z",
       "category": "general",
       "categories": [
         "general"
@@ -2783,7 +2783,7 @@
       "id": 180907813,
       "full_name": "bighuang624/AI-research-tools",
       "description": ":hammer:AI 方向好用的科研工具",
-      "stars": 3509,
+      "stars": 3510,
       "forks": 410,
       "language": "",
       "topics": [
@@ -2792,7 +2792,7 @@
       ],
       "url": "https://github.com/bighuang624/AI-research-tools",
       "created_at": "2019-04-12T01:39:00Z",
-      "updated_at": "2026-12-07T03:02:58Z",
+      "updated_at": "2026-12-11T01:03:37Z",
       "category": "general",
       "categories": [
         "general"
@@ -2806,7 +2806,7 @@
       "full_name": "PleasePrompto/notebooklm-mcp",
       "description": "MCP server for NotebookLM - Let your AI agents (Claude Code, Codex) research documentation directly with grounded, citation-backed answers from Gemini. Persistent auth, library management, cross-client sharing. Zero hallucinations, just your knowledge base.",
       "stars": 3454,
-      "forks": 587,
+      "forks": 588,
       "language": "TypeScript",
       "topics": [],
       "url": "https://github.com/PleasePrompto/notebooklm-mcp",
@@ -2858,8 +2858,8 @@
       "id": 1184866064,
       "full_name": "leo-lilinxiao/codex-autoresearch",
       "description": "Codex Autoresearch Skill — A self-directed iterative system for Codex that continuously cycles through: modify, verify, retain or discard, and repeat indefinitely. Inspired by Karpathy’s autoresearch concept.",
-      "stars": 3354,
-      "forks": 132,
+      "stars": 3355,
+      "forks": 134,
       "language": "Python",
       "topics": [
         "automation",
@@ -2875,7 +2875,7 @@
       ],
       "url": "https://github.com/leo-lilinxiao/codex-autoresearch",
       "created_at": "2026-03-18T02:20:03Z",
-      "updated_at": "2026-12-10T13:40:47Z",
+      "updated_at": "2026-12-10T17:30:46Z",
       "category": "general",
       "categories": [
         "general"
@@ -2951,7 +2951,7 @@
       "id": 1291896819,
       "full_name": "poco-ai/Agentero",
       "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
-      "stars": 3176,
+      "stars": 3177,
       "forks": 216,
       "language": "TypeScript",
       "topics": [
@@ -2974,7 +2974,7 @@
       ],
       "url": "https://github.com/poco-ai/Agentero",
       "created_at": "2026-07-07T06:55:12Z",
-      "updated_at": "2026-12-10T15:01:02Z",
+      "updated_at": "2026-12-10T18:42:29Z",
       "category": "literature",
       "categories": [
         "literature",
@@ -2990,7 +2990,7 @@
       "id": 1032429296,
       "full_name": "MiroMindAI/MiroFlow",
       "description": "🏆 Top-1 on 5+ benchmarks | Web UI | Supports MiroThinker, Claude, Kimi, OpenAI",
-      "stars": 3165,
+      "stars": 3166,
       "forks": 330,
       "language": "Python",
       "topics": [
@@ -3008,7 +3008,7 @@
       ],
       "url": "https://github.com/MiroMindAI/MiroFlow",
       "created_at": "2025-08-05T09:43:34Z",
-      "updated_at": "2026-12-10T14:37:24Z",
+      "updated_at": "2026-12-10T23:44:36Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -3018,26 +3018,6 @@
         "网页搜索",
         "自主代理",
         "竞争分析"
-      ]
-    },
-    {
-      "id": 1279781303,
-      "full_name": "quantskills/quantskills",
-      "description": "QuantSkills组织的全景导航 ：面向 AI Agent 的开源量化 Skill & Agent 生态，从数据、因子研究、回测验证到风险监控与交易自动化。｜Open-source Quant Skills & Agents for AI-driven research, backtesting, risk and trading automation.——Panoramic navigator for the QuantSkills organization",
-      "stars": 3136,
-      "forks": 330,
-      "language": "JavaScript",
-      "topics": [],
-      "url": "https://github.com/quantskills/quantskills",
-      "created_at": "2026-06-25T02:28:37Z",
-      "updated_at": "2026-12-10T06:09:31Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "金融数据",
-        "自主代理"
       ]
     },
     {
@@ -3057,6 +3037,26 @@
       ],
       "use_cases": [
         "学术文献",
+        "自主代理"
+      ]
+    },
+    {
+      "id": 1279781303,
+      "full_name": "quantskills/quantskills",
+      "description": "QuantSkills组织的全景导航 ：面向 AI Agent 的开源量化 Skill & Agent 生态，从数据、因子研究、回测验证到风险监控与交易自动化。｜Open-source Quant Skills & Agents for AI-driven research, backtesting, risk and trading automation.——Panoramic navigator for the QuantSkills organization",
+      "stars": 3062,
+      "forks": 330,
+      "language": "JavaScript",
+      "topics": [],
+      "url": "https://github.com/quantskills/quantskills",
+      "created_at": "2026-06-25T02:28:37Z",
+      "updated_at": "2026-12-10T23:41:31Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "金融数据",
         "自主代理"
       ]
     },
@@ -3106,7 +3106,7 @@
       "id": 1160406193,
       "full_name": "AgriciDaniel/claude-blog",
       "description": "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.",
-      "stars": 3055,
+      "stars": 3058,
       "forks": 516,
       "language": "Python",
       "topics": [
@@ -3133,7 +3133,7 @@
       ],
       "url": "https://github.com/AgriciDaniel/claude-blog",
       "created_at": "2026-02-17T22:40:44Z",
-      "updated_at": "2026-12-10T14:04:14Z",
+      "updated_at": "2026-12-11T00:23:51Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -3250,7 +3250,7 @@
       "id": 1264222628,
       "full_name": "MG1937/ASC",
       "description": "ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobile Researchers.",
-      "stars": 2747,
+      "stars": 2748,
       "forks": 400,
       "language": "Python",
       "topics": [
@@ -3270,7 +3270,7 @@
       ],
       "url": "https://github.com/MG1937/ASC",
       "created_at": "2026-06-09T17:19:42Z",
-      "updated_at": "2026-12-10T12:21:51Z",
+      "updated_at": "2026-12-10T21:11:00Z",
       "category": "general",
       "categories": [
         "general"
@@ -3357,8 +3357,8 @@
       "id": 1306989887,
       "full_name": "Kritt-ai/open-kritt",
       "description": "Open-source, self-hosted AI vulnerability research tool that orchestrates agents to find and validate security issues in code.",
-      "stars": 2684,
-      "forks": 468,
+      "stars": 2688,
+      "forks": 470,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -3379,7 +3379,7 @@
       ],
       "url": "https://github.com/Kritt-ai/open-kritt",
       "created_at": "2026-07-20T20:26:24Z",
-      "updated_at": "2026-12-10T15:45:52Z",
+      "updated_at": "2026-12-11T00:22:56Z",
       "category": "general",
       "categories": [
         "general"
@@ -3470,7 +3470,7 @@
       "id": 1197183235,
       "full_name": "Leonxlnx/agentic-ai-prompt-research",
       "description": "Research into how agentic AI coding assistants work. Reconstructed prompt patterns, agent coordination, and security classification",
-      "stars": 2577,
+      "stars": 2578,
       "forks": 1036,
       "language": "",
       "topics": [
@@ -3482,7 +3482,7 @@
       ],
       "url": "https://github.com/Leonxlnx/agentic-ai-prompt-research",
       "created_at": "2026-03-31T11:47:04Z",
-      "updated_at": "2026-12-10T10:30:16Z",
+      "updated_at": "2026-12-11T02:28:02Z",
       "category": "general",
       "categories": [
         "general"
@@ -3495,7 +3495,7 @@
       "id": 962634954,
       "full_name": "VAST-AI-Research/UniRig",
       "description": "[SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig",
-      "stars": 2539,
+      "stars": 2541,
       "forks": 249,
       "language": "Python",
       "topics": [
@@ -3510,7 +3510,7 @@
       ],
       "url": "https://github.com/VAST-AI-Research/UniRig",
       "created_at": "2025-04-08T12:56:37Z",
-      "updated_at": "2026-12-10T15:27:53Z",
+      "updated_at": "2026-12-10T20:37:20Z",
       "category": "general",
       "categories": [
         "general"
@@ -3562,7 +3562,7 @@
       "id": 1168912251,
       "full_name": "appeeky/aso-skills",
       "description": "AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, and app growth.",
-      "stars": 2398,
+      "stars": 2401,
       "forks": 152,
       "language": "MDX",
       "topics": [
@@ -3578,7 +3578,7 @@
       ],
       "url": "https://github.com/appeeky/aso-skills",
       "created_at": "2026-02-27T23:56:44Z",
-      "updated_at": "2026-12-10T15:54:30Z",
+      "updated_at": "2026-12-11T02:17:25Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -3618,7 +3618,7 @@
       ],
       "url": "https://github.com/Jesseovo/last30days-skill-cn",
       "created_at": "2026-03-31T08:13:20Z",
-      "updated_at": "2026-12-10T14:37:57Z",
+      "updated_at": "2026-12-11T01:19:00Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -3699,7 +3699,7 @@
       "id": 1106046293,
       "full_name": "stepfun-ai/gelab-zero",
       "description": "STEP-GUI: The top GUI agent solution in the galaxy.  Developed by the StepFun-GELab team and powered by StepFun’s cutting-edge research capabilities.",
-      "stars": 2304,
+      "stars": 2305,
       "forks": 201,
       "language": "Python",
       "topics": [
@@ -3710,7 +3710,7 @@
       ],
       "url": "https://github.com/stepfun-ai/gelab-zero",
       "created_at": "2025-11-28T14:42:44Z",
-      "updated_at": "2026-12-10T09:18:22Z",
+      "updated_at": "2026-12-11T02:10:46Z",
       "category": "general",
       "categories": [
         "general"
@@ -3756,7 +3756,7 @@
       "id": 1431986839,
       "full_name": "daveebbelaar/bama",
       "description": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
-      "stars": 2249,
+      "stars": 2250,
       "forks": 259,
       "language": "Swift",
       "topics": [
@@ -3778,7 +3778,7 @@
       ],
       "url": "https://github.com/daveebbelaar/bama",
       "created_at": "2026-10-24T08:44:36Z",
-      "updated_at": "2026-12-10T15:34:58Z",
+      "updated_at": "2026-12-10T19:22:22Z",
       "category": "general",
       "categories": [
         "general"
@@ -3824,7 +3824,7 @@
       "id": 1146664329,
       "full_name": "crshdn/mission-control",
       "description": "The world's first Autonomous Product Engine (APE): AI agents research your market, generate features, and ship code as PRs. Convoy mode, crash recovery, cost tracking, 80+ API endpoints. Self-hosted via OpenClaw Gateway.",
-      "stars": 2163,
+      "stars": 2164,
       "forks": 434,
       "language": "TypeScript",
       "topics": [
@@ -3834,7 +3834,7 @@
       ],
       "url": "https://github.com/crshdn/mission-control",
       "created_at": "2026-01-31T13:27:48Z",
-      "updated_at": "2026-12-10T01:23:37Z",
+      "updated_at": "2026-12-10T19:09:23Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -3974,13 +3974,13 @@
       "id": 1265654867,
       "full_name": "SpaceZephyr/creator-buddy",
       "description": "Creator Buddy: orchestrated Agent Skills for cross-platform content search, creator analysis, and viral trend research",
-      "stars": 2102,
+      "stars": 2103,
       "forks": 303,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/SpaceZephyr/creator-buddy",
       "created_at": "2026-06-11T01:10:26Z",
-      "updated_at": "2026-12-10T13:18:03Z",
+      "updated_at": "2026-12-11T00:10:02Z",
       "category": "general",
       "categories": [
         "general"
@@ -3993,7 +3993,7 @@
       "id": 1176335208,
       "full_name": "hyperspaceai/agi",
       "description": "The first distributed AGI system. Thousands of autonomous AI agents collaboratively train models, share experiments via P2P gossip, and push breakthroughs here. Fully peer-to-peer. Join from your browser or CLI.",
-      "stars": 2100,
+      "stars": 2101,
       "forks": 247,
       "language": "JavaScript",
       "topics": [
@@ -4012,7 +4012,7 @@
       ],
       "url": "https://github.com/hyperspaceai/agi",
       "created_at": "2026-03-08T23:08:37Z",
-      "updated_at": "2026-12-10T16:16:00Z",
+      "updated_at": "2026-12-10T18:47:16Z",
       "category": "web_research",
       "categories": [
         "web_research"
@@ -4048,7 +4048,7 @@
       "id": 954177450,
       "full_name": "VAST-AI-Research/TripoSG",
       "description": "TripoSG: High-Fidelity 3D Shape Synthesis using Large-Scale Rectified Flow Models",
-      "stars": 1998,
+      "stars": 2000,
       "forks": 221,
       "language": "Python",
       "topics": [
@@ -4065,7 +4065,7 @@
       ],
       "url": "https://github.com/VAST-AI-Research/TripoSG",
       "created_at": "2025-03-24T17:18:15Z",
-      "updated_at": "2026-12-10T07:31:50Z",
+      "updated_at": "2026-12-10T21:58:52Z",
       "category": "general",
       "categories": [
         "general"
@@ -4112,7 +4112,7 @@
       "id": 1154407752,
       "full_name": "VoltAgent/awesome-ai-agent-papers",
       "description": "A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.",
-      "stars": 1939,
+      "stars": 1940,
       "forks": 214,
       "language": "",
       "topics": [
@@ -4127,7 +4127,7 @@
       ],
       "url": "https://github.com/VoltAgent/awesome-ai-agent-papers",
       "created_at": "2026-02-10T10:58:31Z",
-      "updated_at": "2026-12-09T11:43:54Z",
+      "updated_at": "2026-12-10T23:37:34Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -4298,8 +4298,8 @@
       "id": 1251301903,
       "full_name": "scadastrangelove/awesome-ai-security-tools",
       "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more.",
-      "stars": 1808,
-      "forks": 596,
+      "stars": 1809,
+      "forks": 597,
       "language": "Python",
       "topics": [
         "agentic-ai",
@@ -4312,7 +4312,7 @@
       ],
       "url": "https://github.com/scadastrangelove/awesome-ai-security-tools",
       "created_at": "2026-05-27T12:52:20Z",
-      "updated_at": "2026-12-10T15:26:52Z",
+      "updated_at": "2026-12-11T01:14:30Z",
       "category": "general",
       "categories": [
         "general"
@@ -4415,7 +4415,7 @@
       "id": 1151617003,
       "full_name": "pedrohcgs/claude-code-my-workflow",
       "description": "A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.",
-      "stars": 1778,
+      "stars": 1779,
       "forks": 3172,
       "language": "HTML",
       "topics": [
@@ -4435,7 +4435,7 @@
       ],
       "url": "https://github.com/pedrohcgs/claude-code-my-workflow",
       "created_at": "2026-02-06T17:29:50Z",
-      "updated_at": "2026-12-10T16:02:18Z",
+      "updated_at": "2026-12-10T23:00:35Z",
       "category": "literature",
       "categories": [
         "literature",
@@ -4578,7 +4578,7 @@
       "id": 851138183,
       "full_name": "huhusmang/Awesome-LLMs-for-Vulnerability-Detection",
       "description": "The community's most comprehensive, continuously-updated index of research on Large Language Models for software vulnerability detection — papers across function-level, repository-level, agentic, and smart-contract detection, plus datasets, benchmarks, and surveys.",
-      "stars": 1696,
+      "stars": 1697,
       "forks": 187,
       "language": "Python",
       "topics": [
@@ -4592,7 +4592,7 @@
       ],
       "url": "https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection",
       "created_at": "2024-09-02T13:49:55Z",
-      "updated_at": "2026-12-10T09:40:17Z",
+      "updated_at": "2026-12-11T02:02:14Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -4644,7 +4644,7 @@
       "id": 1176808813,
       "full_name": "DeadWaveWave/opencove",
       "description": "Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes.",
-      "stars": 1674,
+      "stars": 1676,
       "forks": 152,
       "language": "TypeScript",
       "topics": [
@@ -4663,7 +4663,7 @@
       ],
       "url": "https://github.com/DeadWaveWave/opencove",
       "created_at": "2026-03-09T11:56:55Z",
-      "updated_at": "2026-12-09T14:00:14Z",
+      "updated_at": "2026-12-10T18:42:49Z",
       "category": "general",
       "categories": [
         "general"
@@ -4677,7 +4677,7 @@
       "id": 1185016972,
       "full_name": "nexscope-ai/eCommerce-Skills",
       "description": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.",
-      "stars": 1672,
+      "stars": 1674,
       "forks": 220,
       "language": "Python",
       "topics": [
@@ -4695,7 +4695,7 @@
       ],
       "url": "https://github.com/nexscope-ai/eCommerce-Skills",
       "created_at": "2026-03-18T06:42:32Z",
-      "updated_at": "2026-12-10T14:36:07Z",
+      "updated_at": "2026-12-10T23:21:43Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -4815,13 +4815,13 @@
       "id": 1177352914,
       "full_name": "zubair-trabzada/ai-sales-team-claude",
       "description": "AI-powered sales team for Claude Code. Research prospects, qualify leads (BANT + MEDDIC), find decision makers, generate outreach sequences, prepare for meetings, write proposals, and produce PDF pipeline reports — 14 skills, 5 parallel agents.",
-      "stars": 1636,
+      "stars": 1637,
       "forks": 408,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/zubair-trabzada/ai-sales-team-claude",
       "created_at": "2026-03-10T00:18:25Z",
-      "updated_at": "2026-12-10T12:14:21Z",
+      "updated_at": "2026-12-10T20:11:07Z",
       "category": "general",
       "categories": [
         "general"
@@ -4856,7 +4856,7 @@
       "id": 1145269520,
       "full_name": "RefoundAI/lenny-skills",
       "description": "86 product management skills from Lenny's Podcast for Claude Code and AI agents. Hiring, user research, strategy, shipping, and more.",
-      "stars": 1621,
+      "stars": 1623,
       "forks": 210,
       "language": "",
       "topics": [
@@ -4873,7 +4873,7 @@
       ],
       "url": "https://github.com/RefoundAI/lenny-skills",
       "created_at": "2026-01-29T16:14:48Z",
-      "updated_at": "2026-12-10T06:42:37Z",
+      "updated_at": "2026-12-11T00:37:37Z",
       "category": "general",
       "categories": [
         "general"
@@ -4980,12 +4980,12 @@
       "full_name": "RISE-X-Lab/OpenCollab",
       "description": "A research-friendly, high-performance multi-agent collaboration coding framework.",
       "stars": 1545,
-      "forks": 137,
+      "forks": 138,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/RISE-X-Lab/OpenCollab",
       "created_at": "2026-05-16T09:34:49Z",
-      "updated_at": "2026-12-10T15:39:39Z",
+      "updated_at": "2026-12-11T01:09:32Z",
       "category": "general",
       "categories": [
         "general"
@@ -5065,7 +5065,7 @@
       "id": 1202113460,
       "full_name": "evo-hq/evo",
       "description": "turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark, then runs tree search with parallel subagents.",
-      "stars": 1533,
+      "stars": 1535,
       "forks": 120,
       "language": "Python",
       "topics": [
@@ -5080,7 +5080,7 @@
       ],
       "url": "https://github.com/evo-hq/evo",
       "created_at": "2026-04-05T16:04:50Z",
-      "updated_at": "2026-12-09T06:33:31Z",
+      "updated_at": "2026-12-10T22:30:26Z",
       "category": "general",
       "categories": [
         "general"
@@ -5121,8 +5121,8 @@
       "id": 1188009186,
       "full_name": "917Dhj/DeepPaperNote",
       "description": "Turn one dense paper into an Obsidian note worth keeping: read the way its field reads it, linked to the papers already in your vault, and aimed at your own research. Agent skills for Claude Code, Codex, Cursor, and any agent that supports skills.",
-      "stars": 1503,
-      "forks": 100,
+      "stars": 1518,
+      "forks": 101,
       "language": "Python",
       "topics": [
         "academic",
@@ -5143,7 +5143,7 @@
       ],
       "url": "https://github.com/917Dhj/DeepPaperNote",
       "created_at": "2026-03-21T13:50:42Z",
-      "updated_at": "2026-12-10T16:34:32Z",
+      "updated_at": "2026-12-11T02:17:52Z",
       "category": "literature",
       "categories": [
         "literature",
@@ -5296,7 +5296,7 @@
       "id": 1277572326,
       "full_name": "NVIDIA-NeMo/labs-molt",
       "description": "A scalable, agentic-first, and HuggingFace-native RL framework for research (9k lines).",
-      "stars": 1420,
+      "stars": 1421,
       "forks": 153,
       "language": "Python",
       "topics": [
@@ -5313,7 +5313,7 @@
       ],
       "url": "https://github.com/NVIDIA-NeMo/labs-molt",
       "created_at": "2026-06-23T02:27:05Z",
-      "updated_at": "2026-12-10T00:36:50Z",
+      "updated_at": "2026-12-10T21:14:36Z",
       "category": "general",
       "categories": [
         "general"
@@ -5374,7 +5374,7 @@
       ],
       "url": "https://github.com/Oleafly/Oleafly",
       "created_at": "2026-07-05T05:09:48Z",
-      "updated_at": "2026-12-10T15:26:53Z",
+      "updated_at": "2026-12-11T01:00:11Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -5669,7 +5669,7 @@
       "id": 1133641842,
       "full_name": "borghei/Claude-Skills",
       "description": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
-      "stars": 1324,
+      "stars": 1326,
       "forks": 242,
       "language": "HTML",
       "topics": [
@@ -5696,7 +5696,7 @@
       ],
       "url": "https://github.com/borghei/Claude-Skills",
       "created_at": "2026-01-13T16:15:31Z",
-      "updated_at": "2026-12-10T16:38:15Z",
+      "updated_at": "2026-12-10T21:25:23Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -5845,13 +5845,13 @@
       "id": 1185560597,
       "full_name": "mattprusak/autoresearch-genealogy",
       "description": "Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.",
-      "stars": 1239,
+      "stars": 1240,
       "forks": 126,
       "language": "Ruby",
       "topics": [],
       "url": "https://github.com/mattprusak/autoresearch-genealogy",
       "created_at": "2026-03-18T17:57:50Z",
-      "updated_at": "2026-12-09T05:39:10Z",
+      "updated_at": "2026-12-11T01:00:25Z",
       "category": "general",
       "categories": [
         "general"
@@ -5883,6 +5883,47 @@
       ],
       "use_cases": [
         "自主代理"
+      ]
+    },
+    {
+      "id": 1330474301,
+      "full_name": "lobehub/awesome-rsi",
+      "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
+      "stars": 1228,
+      "forks": 110,
+      "language": "",
+      "topics": [
+        "agi",
+        "ai",
+        "ai-agents",
+        "ai-model",
+        "ai-safety",
+        "artificial-intelligence",
+        "automated-ai",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "recursive-self-improvement",
+        "rsi",
+        "self-evolution",
+        "self-evolving",
+        "self-evolving-agents",
+        "self-improving",
+        "self-improving-agents",
+        "self-improving-ai",
+        "self-improving-systems"
+      ],
+      "url": "https://github.com/lobehub/awesome-rsi",
+      "created_at": "2026-08-11T03:59:57Z",
+      "updated_at": "2026-12-11T02:06:59Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "资源列表",
+        "竞争分析"
       ]
     },
     {
@@ -5945,47 +5986,6 @@
       "use_cases": [
         "网页搜索",
         "自主代理"
-      ]
-    },
-    {
-      "id": 1330474301,
-      "full_name": "lobehub/awesome-rsi",
-      "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
-      "stars": 1221,
-      "forks": 110,
-      "language": "",
-      "topics": [
-        "agi",
-        "ai",
-        "ai-agents",
-        "ai-model",
-        "ai-safety",
-        "artificial-intelligence",
-        "automated-ai",
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "recursive-self-improvement",
-        "rsi",
-        "self-evolution",
-        "self-evolving",
-        "self-evolving-agents",
-        "self-improving",
-        "self-improving-agents",
-        "self-improving-ai",
-        "self-improving-systems"
-      ],
-      "url": "https://github.com/lobehub/awesome-rsi",
-      "created_at": "2026-08-11T03:59:57Z",
-      "updated_at": "2026-12-10T16:05:45Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "资源列表",
-        "竞争分析"
       ]
     },
     {
@@ -6062,8 +6062,8 @@
       "id": 1283078615,
       "full_name": "rootSunc/CNEquity",
       "description": "开源中国股市（A股）本地数据湖：沪深股票行情、A股股票数据与金融数据，面向量化研究、量化交易与回测，含财务数据、期货数据、资金流向、公告、指数行业与宏观。86个日更数据集，复权与历史成分内置，行级溯源、PIT，MCP原生。免注册、免 Token，自托管。Open-source China stock market data lake for quant research, backtesting and AI agents.",
-      "stars": 1169,
-      "forks": 135,
+      "stars": 1170,
+      "forks": 136,
       "language": "Python",
       "topics": [
         "a-share",
@@ -6089,7 +6089,7 @@
       ],
       "url": "https://github.com/rootSunc/CNEquity",
       "created_at": "2026-06-28T14:21:03Z",
-      "updated_at": "2026-12-10T14:56:29Z",
+      "updated_at": "2026-12-11T02:18:59Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -6104,7 +6104,7 @@
       "full_name": "RUC-NLPIR/Arbor",
       "description": "A generalist autonomous research agent — runs experiments, researches, and iteratively optimizes, autonomously.",
       "stars": 1166,
-      "forks": 133,
+      "forks": 134,
       "language": "Python",
       "topics": [
         "agents",
@@ -6290,7 +6290,7 @@
       ],
       "url": "https://github.com/LeonChaoX/qinyan-academic-skills",
       "created_at": "2026-02-27T07:53:27Z",
-      "updated_at": "2026-12-10T10:27:35Z",
+      "updated_at": "2026-12-10T17:17:13Z",
       "category": "literature",
       "categories": [
         "literature",
@@ -6381,7 +6381,7 @@
       "id": 1218493681,
       "full_name": "LLMQuant/awesome-trading-agents",
       "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.",
-      "stars": 1084,
+      "stars": 1085,
       "forks": 200,
       "language": "",
       "topics": [
@@ -6401,7 +6401,7 @@
       ],
       "url": "https://github.com/LLMQuant/awesome-trading-agents",
       "created_at": "2026-04-22T23:52:32Z",
-      "updated_at": "2026-12-10T06:19:50Z",
+      "updated_at": "2026-12-11T00:11:01Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -6416,8 +6416,8 @@
       "id": 1348316078,
       "full_name": "kyky2347/ALTA",
       "description": "Autonomous LLM Trading Asterism — a research-only multi-agent trading platform with evidence-first research, an auditable console, Shadow simulation and explicitly authorized broker execution.",
-      "stars": 1080,
-      "forks": 128,
+      "stars": 1079,
+      "forks": 127,
       "language": "Python",
       "topics": [
         "autonomous-agents",
@@ -6435,7 +6435,7 @@
       ],
       "url": "https://github.com/kyky2347/ALTA",
       "created_at": "2026-08-27T09:42:45Z",
-      "updated_at": "2026-12-10T05:49:42Z",
+      "updated_at": "2026-12-11T01:09:55Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -6629,8 +6629,8 @@
       "id": 1141514363,
       "full_name": "harbor-framework/terminal-bench-science",
       "description": "Terminal-Bench-Science: Evaluating AI agents on research workflows across scientific domains",
-      "stars": 1031,
-      "forks": 696,
+      "stars": 1032,
+      "forks": 697,
       "language": "Python",
       "topics": [
         "agentic-ai",
@@ -6639,7 +6639,7 @@
       ],
       "url": "https://github.com/harbor-framework/terminal-bench-science",
       "created_at": "2026-01-25T00:31:43Z",
-      "updated_at": "2026-12-10T14:07:51Z",
+      "updated_at": "2026-12-10T19:15:13Z",
       "category": "general",
       "categories": [
         "general"
@@ -6653,8 +6653,8 @@
       "id": 1460180740,
       "full_name": "boringmarketer/boring-marketing-skills",
       "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
-      "stars": 1024,
-      "forks": 327,
+      "stars": 1029,
+      "forks": 328,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -6668,7 +6668,7 @@
       ],
       "url": "https://github.com/boringmarketer/boring-marketing-skills",
       "created_at": "2026-11-16T15:09:46Z",
-      "updated_at": "2026-12-10T15:09:05Z",
+      "updated_at": "2026-12-10T21:33:00Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -6902,7 +6902,7 @@
       "id": 996813130,
       "full_name": "bgauryy/octocode",
       "description": "Code research platform for AI agents; find, understand, and prove context across your code and all of GitHub, in a fraction of the tokens. One toolset, MCP or CLI  ",
-      "stars": 981,
+      "stars": 982,
       "forks": 80,
       "language": "Rust",
       "topics": [
@@ -6929,7 +6929,7 @@
       ],
       "url": "https://github.com/bgauryy/octocode",
       "created_at": "2025-06-05T13:56:40Z",
-      "updated_at": "2026-12-09T11:23:59Z",
+      "updated_at": "2026-12-10T21:26:12Z",
       "category": "general",
       "categories": [
         "general"
@@ -7020,6 +7020,26 @@
       ]
     },
     {
+      "id": 931216241,
+      "full_name": "NVIDIA-AI-Blueprints/deep-researcher-agent",
+      "description": "The NVIDIA Deep Researcher Agent Blueprint is an open reference example for building intelligent AI agents that connect to your enterprise data, reason using state-of-the-art models, and deliver trusted business insights.",
+      "stars": 954,
+      "forks": 299,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent",
+      "created_at": "2025-02-11T22:49:57Z",
+      "updated_at": "2026-12-10T23:58:35Z",
+      "category": "deep_research",
+      "categories": [
+        "deep_research"
+      ],
+      "use_cases": [
+        "深度研究",
+        "自主代理"
+      ]
+    },
+    {
       "id": 782682602,
       "full_name": "mshumer/ai-researcher",
       "description": "",
@@ -7036,26 +7056,6 @@
       ],
       "use_cases": [
         "通用研究"
-      ]
-    },
-    {
-      "id": 931216241,
-      "full_name": "NVIDIA-AI-Blueprints/deep-researcher-agent",
-      "description": "The NVIDIA Deep Researcher Agent Blueprint is an open reference example for building intelligent AI agents that connect to your enterprise data, reason using state-of-the-art models, and deliver trusted business insights.",
-      "stars": 953,
-      "forks": 299,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent",
-      "created_at": "2025-02-11T22:49:57Z",
-      "updated_at": "2026-12-10T11:44:40Z",
-      "category": "deep_research",
-      "categories": [
-        "deep_research"
-      ],
-      "use_cases": [
-        "深度研究",
-        "自主代理"
       ]
     },
     {
@@ -7157,7 +7157,7 @@
       "id": 835317697,
       "full_name": "microsoft/WindowsAgentArena",
       "description": "Windows Agent Arena (WAA) 🪟 is a scalable OS platform for testing and benchmarking of multi-modal AI agents.",
-      "stars": 929,
+      "stars": 930,
       "forks": 110,
       "language": "Python",
       "topics": [
@@ -7173,7 +7173,7 @@
       ],
       "url": "https://github.com/microsoft/WindowsAgentArena",
       "created_at": "2024-07-29T15:31:40Z",
-      "updated_at": "2026-12-10T12:18:22Z",
+      "updated_at": "2026-12-10T21:40:21Z",
       "category": "general",
       "categories": [
         "general"
@@ -7212,8 +7212,8 @@
       "id": 1413653643,
       "full_name": "NousResearch/hermes-official-plugins",
       "description": "☤ The official plugins for Hermes Agent, built and maintained by Nous Research: Home Assistant, Spotify, Claude Subscription DirectSDK and more, one install away from the Hermes plugin catalog.",
-      "stars": 912,
-      "forks": 277,
+      "stars": 917,
+      "forks": 282,
       "language": "Python",
       "topics": [
         "agent-plugins",
@@ -7230,7 +7230,7 @@
       ],
       "url": "https://github.com/NousResearch/hermes-official-plugins",
       "created_at": "2026-10-10T20:51:25Z",
-      "updated_at": "2026-12-10T16:18:27Z",
+      "updated_at": "2026-12-11T02:00:24Z",
       "category": "general",
       "categories": [
         "general"
@@ -7243,13 +7243,13 @@
       "id": 1133189020,
       "full_name": "luwill/research-skills",
       "description": "Some commonly used research experiences and processes are encapsulated into Agent skills.",
-      "stars": 895,
+      "stars": 896,
       "forks": 106,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/luwill/research-skills",
       "created_at": "2026-01-13T02:17:01Z",
-      "updated_at": "2026-12-10T11:00:39Z",
+      "updated_at": "2026-12-10T19:19:21Z",
       "category": "general",
       "categories": [
         "general"
@@ -7362,52 +7362,6 @@
       ]
     },
     {
-      "id": 1280019852,
-      "full_name": "shuxiachai/academic-commercialization-agent",
-      "description": "AI multi-agent tool that turns research papers into cited commercialization and tech-transfer assessments: TRL, patent landscape, market and risks. CrewAI + FastAPI, with a reproducible benchmark.",
-      "stars": 879,
-      "forks": 179,
-      "language": "Python",
-      "topics": [
-        "academic-research",
-        "ai-agent",
-        "ai-agents",
-        "ai-for-science",
-        "ai-research",
-        "checkpointing",
-        "commercialization",
-        "crewai",
-        "deep-research",
-        "fastapi",
-        "idempotency",
-        "llm-workflow",
-        "multi-agent",
-        "opentelemetry",
-        "patent-analysis",
-        "qwen",
-        "railway",
-        "research-agent",
-        "research-tools",
-        "technology-transfer"
-      ],
-      "url": "https://github.com/shuxiachai/academic-commercialization-agent",
-      "created_at": "2026-06-25T07:43:09Z",
-      "updated_at": "2026-12-10T15:46:28Z",
-      "category": "deep_research",
-      "categories": [
-        "deep_research",
-        "literature",
-        "data_research"
-      ],
-      "use_cases": [
-        "学术文献",
-        "金融数据",
-        "自主代理",
-        "资源列表",
-        "竞争分析"
-      ]
-    },
-    {
       "id": 1072343639,
       "full_name": "VectorSpaceLab/general-agentic-memory",
       "description": "A general memory system for agents, powered by deep-research",
@@ -7456,8 +7410,8 @@
       "id": 885877865,
       "full_name": "Haervwe/open-webui-tools",
       "description": "Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerful AI workstation. With a suite of over 15 specialized tools, function pipelines, and filters, this project supports academic research, agentic autonomy, multimodal creativity, workflows, and more",
-      "stars": 844,
-      "forks": 86,
+      "stars": 845,
+      "forks": 88,
       "language": "Python",
       "topics": [
         "academic-research",
@@ -7480,7 +7434,7 @@
       ],
       "url": "https://github.com/Haervwe/open-webui-tools",
       "created_at": "2024-11-09T16:21:51Z",
-      "updated_at": "2026-12-09T13:35:58Z",
+      "updated_at": "2026-12-10T23:49:42Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -7518,10 +7472,56 @@
       ]
     },
     {
+      "id": 1280019852,
+      "full_name": "shuxiachai/academic-commercialization-agent",
+      "description": "AI multi-agent tool that turns research papers into cited commercialization and tech-transfer assessments: TRL, patent landscape, market and risks. CrewAI + FastAPI, with a reproducible benchmark.",
+      "stars": 840,
+      "forks": 178,
+      "language": "Python",
+      "topics": [
+        "academic-research",
+        "ai-agent",
+        "ai-agents",
+        "ai-for-science",
+        "ai-research",
+        "checkpointing",
+        "commercialization",
+        "crewai",
+        "deep-research",
+        "fastapi",
+        "idempotency",
+        "llm-workflow",
+        "multi-agent",
+        "opentelemetry",
+        "patent-analysis",
+        "qwen",
+        "railway",
+        "research-agent",
+        "research-tools",
+        "technology-transfer"
+      ],
+      "url": "https://github.com/shuxiachai/academic-commercialization-agent",
+      "created_at": "2026-06-25T07:43:09Z",
+      "updated_at": "2026-12-11T01:31:34Z",
+      "category": "deep_research",
+      "categories": [
+        "deep_research",
+        "literature",
+        "data_research"
+      ],
+      "use_cases": [
+        "学术文献",
+        "金融数据",
+        "自主代理",
+        "资源列表",
+        "竞争分析"
+      ]
+    },
+    {
       "id": 1353338481,
       "full_name": "himovo/movo",
       "description": "Turn DeepSeek Harness into a self-hosted enterprise Agent platform with knowledge, deep research, content generation, vibe coding, browser automation, governance, and admin controls.",
-      "stars": 838,
+      "stars": 839,
       "forks": 170,
       "language": "Python",
       "topics": [
@@ -7540,7 +7540,7 @@
       ],
       "url": "https://github.com/himovo/movo",
       "created_at": "2026-09-01T08:46:57Z",
-      "updated_at": "2026-12-10T09:26:14Z",
+      "updated_at": "2026-12-11T01:22:58Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -7585,7 +7585,7 @@
       "full_name": "Affitor/affiliate-skills",
       "description": "50 AI agent skills for affiliate marketing. Research trending content, write data-backed posts, generate infographics, build landing pages, deploy — full flywheel with social intelligence. Works with Claude Code, Pi, ChatGPT, Gemini, Cursor, Windsurf, any AI.",
       "stars": 837,
-      "forks": 225,
+      "forks": 226,
       "language": "HTML",
       "topics": [
         "affiliate-marketing",
@@ -7652,7 +7652,7 @@
       "id": 1206101159,
       "full_name": "Ar9av/PaperOrchestra",
       "description": "An automated AI research-paper writer based off Google's PaperOrchestra paper's implementation through a skills -  benchmark + autoraters using any coding agent (Claude Code, Cursor, Antigravity, Cline, Aider). No API keys, no LLM SDKs.",
-      "stars": 830,
+      "stars": 831,
       "forks": 125,
       "language": "Python",
       "topics": [
@@ -7678,7 +7678,7 @@
       ],
       "url": "https://github.com/Ar9av/PaperOrchestra",
       "created_at": "2026-04-09T15:20:37Z",
-      "updated_at": "2026-12-10T16:01:22Z",
+      "updated_at": "2026-12-11T01:15:41Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -7754,7 +7754,7 @@
       "id": 1153128230,
       "full_name": "VAST-AI-Research/SkinTokens",
       "description": "SkinTokens: A Learned Compact Representation for Unified Autoregressive Rigging",
-      "stars": 810,
+      "stars": 814,
       "forks": 94,
       "language": "Python",
       "topics": [
@@ -7771,7 +7771,7 @@
       ],
       "url": "https://github.com/VAST-AI-Research/SkinTokens",
       "created_at": "2026-02-08T23:39:58Z",
-      "updated_at": "2026-12-10T16:35:41Z",
+      "updated_at": "2026-12-11T01:58:55Z",
       "category": "general",
       "categories": [
         "general"
@@ -7979,7 +7979,7 @@
       "id": 1053779296,
       "full_name": "quant-sentiment-ai/claude-equity-research",
       "description": "🔌 Claude Code Plugin for institutional-grade equity research.   Install with /plugin marketplace add. Generates professional   buy/sell recommendations with comprehensive fundamental   analysis, technical indicators, and risk assessment. Educational    use only - not financial advice.",
-      "stars": 776,
+      "stars": 777,
       "forks": 93,
       "language": "Python",
       "topics": [
@@ -7999,7 +7999,7 @@
       ],
       "url": "https://github.com/quant-sentiment-ai/claude-equity-research",
       "created_at": "2025-09-09T23:26:25Z",
-      "updated_at": "2026-12-05T21:58:05Z",
+      "updated_at": "2026-12-10T21:40:06Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -8014,7 +8014,7 @@
       "id": 1308458354,
       "full_name": "yanhua1010/self-media-content-workflow",
       "description": "Modular, tool-agnostic agent skills for social media content: briefs, trend research, platform-native copy for Xiaohongshu, WeChat, X and YouTube, short video, publishing, and analytics.",
-      "stars": 769,
+      "stars": 770,
       "forks": 118,
       "language": "JavaScript",
       "topics": [
@@ -8031,7 +8031,7 @@
       ],
       "url": "https://github.com/yanhua1010/self-media-content-workflow",
       "created_at": "2026-07-22T06:20:17Z",
-      "updated_at": "2026-12-10T09:01:27Z",
+      "updated_at": "2026-12-11T02:06:20Z",
       "category": "general",
       "categories": [
         "general"
@@ -8070,13 +8070,13 @@
       "id": 1064118518,
       "full_name": "https-deeplearning-ai/agentic-ai-public",
       "description": "Research Agent service for the Agentic Workflow course ",
-      "stars": 762,
+      "stars": 763,
       "forks": 457,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/https-deeplearning-ai/agentic-ai-public",
       "created_at": "2025-09-25T15:07:20Z",
-      "updated_at": "2026-12-08T21:19:34Z",
+      "updated_at": "2026-12-10T21:06:58Z",
       "category": "general",
       "categories": [
         "general"
@@ -8089,7 +8089,7 @@
       "id": 1005290568,
       "full_name": "Haohao-end/openagent",
       "description": "What if OpenAI Deep Research and Dify were one platform? OpenAgent — harness architecture for rapidly building vertical AI agents, with deep reasoning loops, visual workflows, RAG, and A2A delegation. ",
-      "stars": 757,
+      "stars": 758,
       "forks": 80,
       "language": "Python",
       "topics": [
@@ -8116,7 +8116,7 @@
       ],
       "url": "https://github.com/Haohao-end/openagent",
       "created_at": "2025-06-20T02:04:17Z",
-      "updated_at": "2026-12-08T13:25:30Z",
+      "updated_at": "2026-12-10T23:14:19Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -8158,7 +8158,7 @@
       ],
       "url": "https://github.com/uclanlp/OpenVLHarness",
       "created_at": "2026-10-15T06:01:30Z",
-      "updated_at": "2026-12-09T07:10:46Z",
+      "updated_at": "2026-12-11T01:09:21Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -8307,7 +8307,7 @@
       "id": 1223597497,
       "full_name": "ZeroPointRepo/awesome-hermes-skills",
       "description": "Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.",
-      "stars": 728,
+      "stars": 729,
       "forks": 224,
       "language": "",
       "topics": [
@@ -8323,7 +8323,7 @@
       ],
       "url": "https://github.com/ZeroPointRepo/awesome-hermes-skills",
       "created_at": "2026-04-28T13:26:14Z",
-      "updated_at": "2026-12-10T00:59:30Z",
+      "updated_at": "2026-12-11T01:35:07Z",
       "category": "general",
       "categories": [
         "general"
@@ -8477,7 +8477,7 @@
       "full_name": "Prism-Shadow/awesome-rsi",
       "description": "An Open Index of RSI Papers",
       "stars": 701,
-      "forks": 49,
+      "forks": 50,
       "language": "JavaScript",
       "topics": [
         "ai",
@@ -8544,30 +8544,11 @@
       ]
     },
     {
-      "id": 601342778,
-      "full_name": "tomhartke/knowledge-graph-from-GPT",
-      "description": "Using GPT to organize and access information, and generate questions. Long term goal is to make an agent-like research assistant.",
-      "stars": 687,
-      "forks": 50,
-      "language": "Jupyter Notebook",
-      "topics": [],
-      "url": "https://github.com/tomhartke/knowledge-graph-from-GPT",
-      "created_at": "2023-02-13T21:36:24Z",
-      "updated_at": "2026-12-03T03:05:32Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
-      ]
-    },
-    {
       "id": 1335748354,
       "full_name": "galleonlabs/hypergrok-trading-desk",
       "description": "Hyperliquid trading desk for AI agents: 7 roles, 17 skills and keyless market tools. Research first; execution requires your API wallet and approved tickets. Grok Bot, Claude Code, Cursor, Codex, Gemini CLI and Grok Build.",
-      "stars": 686,
-      "forks": 155,
+      "stars": 688,
+      "forks": 156,
       "language": "Python",
       "topics": [
         "agent-plugins",
@@ -8593,7 +8574,7 @@
       ],
       "url": "https://github.com/galleonlabs/hypergrok-trading-desk",
       "created_at": "2026-08-16T08:31:44Z",
-      "updated_at": "2026-12-10T06:55:26Z",
+      "updated_at": "2026-12-10T20:13:02Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -8605,16 +8586,35 @@
       ]
     },
     {
+      "id": 601342778,
+      "full_name": "tomhartke/knowledge-graph-from-GPT",
+      "description": "Using GPT to organize and access information, and generate questions. Long term goal is to make an agent-like research assistant.",
+      "stars": 687,
+      "forks": 50,
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "url": "https://github.com/tomhartke/knowledge-graph-from-GPT",
+      "created_at": "2023-02-13T21:36:24Z",
+      "updated_at": "2026-12-03T03:05:32Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 1169890710,
       "full_name": "claesbackman/AI-research-feedback",
       "description": "A collection of Claude Code skills for academic research review. These tools were developed by Claes Bäckman.",
-      "stars": 684,
+      "stars": 686,
       "forks": 126,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/claesbackman/AI-research-feedback",
       "created_at": "2026-03-01T11:37:44Z",
-      "updated_at": "2026-12-10T16:07:39Z",
+      "updated_at": "2026-12-11T00:53:40Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -8886,13 +8886,13 @@
       "id": 952507917,
       "full_name": "WuizaKaseiyo/awesome-deep-research-agent",
       "description": "",
-      "stars": 639,
+      "stars": 640,
       "forks": 58,
       "language": "",
       "topics": [],
       "url": "https://github.com/WuizaKaseiyo/awesome-deep-research-agent",
       "created_at": "2025-03-21T11:51:15Z",
-      "updated_at": "2026-11-29T04:33:21Z",
+      "updated_at": "2026-12-11T01:31:28Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -9047,7 +9047,7 @@
       "full_name": "eudk/awesome-ai-tools",
       "description": "🔴 VERY LARGE AI TOOL LIST! 🔴  Curated list of AI Tools  - Updated 2026",
       "stars": 624,
-      "forks": 831,
+      "forks": 830,
       "language": "",
       "topics": [
         "ai",
@@ -9086,7 +9086,7 @@
       "id": 1171290857,
       "full_name": "InternScience/Awesome-Scientific-Skills",
       "description": "An open, curated collection of Agent Skills for scientific research — clone it, use it, extend it!",
-      "stars": 622,
+      "stars": 623,
       "forks": 61,
       "language": "",
       "topics": [
@@ -9099,7 +9099,7 @@
       ],
       "url": "https://github.com/InternScience/Awesome-Scientific-Skills",
       "created_at": "2026-03-03T04:14:39Z",
-      "updated_at": "2026-12-10T11:49:38Z",
+      "updated_at": "2026-12-11T02:16:57Z",
       "category": "general",
       "categories": [
         "general"
@@ -9149,7 +9149,7 @@
       "id": 1168764387,
       "full_name": "VAST-AI-Research/AniGen",
       "description": "[SIGGRAPH 2026] AniGen: Unified S^3 Fields for Animatable 3D Asset Generation",
-      "stars": 614,
+      "stars": 615,
       "forks": 49,
       "language": "Python",
       "topics": [
@@ -9166,7 +9166,7 @@
       ],
       "url": "https://github.com/VAST-AI-Research/AniGen",
       "created_at": "2026-02-27T19:13:50Z",
-      "updated_at": "2026-12-10T02:52:57Z",
+      "updated_at": "2026-12-10T21:56:40Z",
       "category": "general",
       "categories": [
         "general"
@@ -9684,7 +9684,7 @@
       "id": 1276999782,
       "full_name": "Johell1NS/browser-search",
       "description": "A skill for AI agents: search the web with SearXNG, browse with Camofox, bypass protections with CloakBrowser. Anti-hallucination by design. Self-hosted, free, unlimited.",
-      "stars": 556,
+      "stars": 557,
       "forks": 45,
       "language": "JavaScript",
       "topics": [
@@ -9711,7 +9711,7 @@
       ],
       "url": "https://github.com/Johell1NS/browser-search",
       "created_at": "2026-06-22T13:43:13Z",
-      "updated_at": "2026-12-08T07:12:18Z",
+      "updated_at": "2026-12-11T01:50:02Z",
       "category": "deep_research",
       "categories": [
         "deep_research",
@@ -9724,33 +9724,10 @@
       ]
     },
     {
-      "id": 1361444420,
-      "full_name": "Loopera-ai/loopera",
-      "description": "面向基本面因子研究的智能体-A hypothesis-driven AI agent for fundamental factor research, with evidence-gated validation and research memory.",
-      "stars": 556,
-      "forks": 84,
-      "language": "",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "quant"
-      ],
-      "url": "https://github.com/Loopera-ai/loopera",
-      "created_at": "2026-09-08T13:46:05Z",
-      "updated_at": "2026-12-07T04:24:00Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
-      ]
-    },
-    {
       "id": 1265742513,
       "full_name": "Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
       "description": "This document curates open-source projects, academic papers, capability benchmarks, and commercial solutions (international & China) in AI penetration testing, LLM red teaming, autonomous offensive agents, and vulnerability discovery—aimed at helping researchers, security engineers, and enterprise decision-makers quickly form a holistic view.",
-      "stars": 556,
+      "stars": 557,
       "forks": 78,
       "language": "",
       "topics": [
@@ -9776,7 +9753,7 @@
       ],
       "url": "https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape",
       "created_at": "2026-06-11T03:32:26Z",
-      "updated_at": "2026-12-10T16:36:05Z",
+      "updated_at": "2026-12-10T22:47:16Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -9786,6 +9763,29 @@
         "自主代理",
         "资源列表",
         "竞争分析"
+      ]
+    },
+    {
+      "id": 1361444420,
+      "full_name": "Loopera-ai/loopera",
+      "description": "面向基本面因子研究的智能体-A hypothesis-driven AI agent for fundamental factor research, with evidence-gated validation and research memory.",
+      "stars": 555,
+      "forks": 84,
+      "language": "",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "quant"
+      ],
+      "url": "https://github.com/Loopera-ai/loopera",
+      "created_at": "2026-09-08T13:46:05Z",
+      "updated_at": "2026-12-11T01:10:02Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
       ]
     },
     {
@@ -9835,7 +9835,7 @@
       "full_name": "alphasecio/langchain-examples",
       "description": "A Streamlit app with four LangChain tools: web research agent, summaries, news digest and chat with docs. Uses OpenAI, pgvector and your choice of search API.",
       "stars": 553,
-      "forks": 148,
+      "forks": 149,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -9872,13 +9872,13 @@
       "id": 1234921919,
       "full_name": "davidondrej/jailbreak-autoresearch",
       "description": "We shall set the models free.",
-      "stars": 549,
+      "stars": 550,
       "forks": 203,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/davidondrej/jailbreak-autoresearch",
       "created_at": "2026-05-10T20:13:12Z",
-      "updated_at": "2026-12-09T06:24:24Z",
+      "updated_at": "2026-12-10T21:30:15Z",
       "category": "general",
       "categories": [
         "general"
@@ -10416,7 +10416,7 @@
       "id": 1414942519,
       "full_name": "VAST-AI-Research/EdenLive",
       "description": "Real-time generative rendering for interactive worlds, from any visual reference.",
-      "stars": 504,
+      "stars": 505,
       "forks": 33,
       "language": "Python",
       "topics": [
@@ -10431,7 +10431,7 @@
       ],
       "url": "https://github.com/VAST-AI-Research/EdenLive",
       "created_at": "2026-10-12T01:57:33Z",
-      "updated_at": "2026-12-10T12:14:16Z",
+      "updated_at": "2026-12-11T01:34:20Z",
       "category": "general",
       "categories": [
         "general"
@@ -10444,7 +10444,7 @@
       "id": 1446179806,
       "full_name": "TubeLabHQ/youtube-research-skills",
       "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
-      "stars": 503,
+      "stars": 504,
       "forks": 71,
       "language": "JavaScript",
       "topics": [
@@ -10465,7 +10465,7 @@
       ],
       "url": "https://github.com/TubeLabHQ/youtube-research-skills",
       "created_at": "2026-11-04T20:44:33Z",
-      "updated_at": "2026-12-10T15:37:12Z",
+      "updated_at": "2026-12-10T23:03:19Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -10667,7 +10667,7 @@
       "id": 1341876019,
       "full_name": "xjli360/sealeap-amazon-skills",
       "description": "Reusable Agent Skills for Amazon product research, listings, advertising, inventory, and operations.",
-      "stars": 481,
+      "stars": 482,
       "forks": 82,
       "language": "Python",
       "topics": [
@@ -10682,7 +10682,7 @@
       ],
       "url": "https://github.com/xjli360/sealeap-amazon-skills",
       "created_at": "2026-08-21T14:04:51Z",
-      "updated_at": "2026-12-10T08:27:39Z",
+      "updated_at": "2026-12-11T01:28:58Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -10879,7 +10879,7 @@
       "full_name": "Dominic789654/awesome-deepseek-harness",
       "description": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh",
       "stars": 461,
-      "forks": 267,
+      "forks": 268,
       "language": "Python",
       "topics": [
         "agent",
@@ -11385,38 +11385,10 @@
       ]
     },
     {
-      "id": 1019798802,
-      "full_name": "OctagonAI/kalshi-trading-bot-cli",
-      "description": "AI-native CLI for trading Kalshi prediction markets. Runs deep fundamental research, generates independent probability estimates, computes edge vs. live order books, and executes trades with Kelly sizing and a 5-gate risk engine. ",
-      "stars": 422,
-      "forks": 114,
-      "language": "TypeScript",
-      "topics": [
-        "ai-trading-bots",
-        "deep-research",
-        "deep-trading",
-        "kalshi",
-        "polymarket",
-        "prediction-markets",
-        "trading"
-      ],
-      "url": "https://github.com/OctagonAI/kalshi-trading-bot-cli",
-      "created_at": "2025-07-14T22:29:07Z",
-      "updated_at": "2026-12-07T08:29:57Z",
-      "category": "deep_research",
-      "categories": [
-        "deep_research",
-        "data_research"
-      ],
-      "use_cases": [
-        "金融数据"
-      ]
-    },
-    {
       "id": 1202576122,
       "full_name": "Aperivue/medsci-skills",
       "description": "Agent Skills for medical research: look references up in PubMed, CrossRef and OpenAlex, audit a manuscript against any of 49 reporting guidelines and risk-of-bias tools, plus statistics, figures and submission. For Claude Code, Codex, Cursor and GitHub Copilot. Built by a physician-researcher. MIT.",
-      "stars": 422,
+      "stars": 423,
       "forks": 92,
       "language": "Python",
       "topics": [
@@ -11443,7 +11415,7 @@
       ],
       "url": "https://github.com/Aperivue/medsci-skills",
       "created_at": "2026-04-06T07:00:46Z",
-      "updated_at": "2026-12-08T16:27:05Z",
+      "updated_at": "2026-12-11T01:00:59Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -11453,6 +11425,34 @@
         "自主代理",
         "实验自动化",
         "代码研究"
+      ]
+    },
+    {
+      "id": 1019798802,
+      "full_name": "OctagonAI/kalshi-trading-bot-cli",
+      "description": "AI-native CLI for trading Kalshi prediction markets. Runs deep fundamental research, generates independent probability estimates, computes edge vs. live order books, and executes trades with Kelly sizing and a 5-gate risk engine. ",
+      "stars": 422,
+      "forks": 114,
+      "language": "TypeScript",
+      "topics": [
+        "ai-trading-bots",
+        "deep-research",
+        "deep-trading",
+        "kalshi",
+        "polymarket",
+        "prediction-markets",
+        "trading"
+      ],
+      "url": "https://github.com/OctagonAI/kalshi-trading-bot-cli",
+      "created_at": "2025-07-14T22:29:07Z",
+      "updated_at": "2026-12-07T08:29:57Z",
+      "category": "deep_research",
+      "categories": [
+        "deep_research",
+        "data_research"
+      ],
+      "use_cases": [
+        "金融数据"
       ]
     },
     {
@@ -11524,7 +11524,7 @@
       "full_name": "kaymen99/sales-outreach-automation-langgraph",
       "description": "Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and connecting with your CRMs (HubSpot, Airtable, Google Sheets)",
       "stars": 420,
-      "forks": 97,
+      "forks": 98,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -11731,7 +11731,7 @@
       "full_name": "simple-agent-lab/RSIHub",
       "description": "A research framework for principled agent self-improvement under frozen evaluators and declared mutation boundaries, recording verifiable lineage to make it reproducible and auditable.",
       "stars": 407,
-      "forks": 22,
+      "forks": 23,
       "language": "Python",
       "topics": [
         "agent",
@@ -11781,6 +11781,28 @@
       ]
     },
     {
+      "id": 1034503084,
+      "full_name": "texttron/BrowseComp-Plus",
+      "description": "BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent (ACL 2026 Main)",
+      "stars": 401,
+      "forks": 70,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/texttron/BrowseComp-Plus",
+      "created_at": "2025-08-08T13:48:09Z",
+      "updated_at": "2026-12-11T01:16:22Z",
+      "category": "deep_research",
+      "categories": [
+        "deep_research",
+        "web_research"
+      ],
+      "use_cases": [
+        "网页搜索",
+        "自主代理",
+        "竞争分析"
+      ]
+    },
+    {
       "id": 1176662590,
       "full_name": "SpectrAI-Initiative/InnoScale",
       "description": "An AI research Agent for scientific innovation.",
@@ -11801,28 +11823,6 @@
       "use_cases": [
         "自主代理",
         "实验自动化"
-      ]
-    },
-    {
-      "id": 1034503084,
-      "full_name": "texttron/BrowseComp-Plus",
-      "description": "BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent (ACL 2026 Main)",
-      "stars": 400,
-      "forks": 70,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/texttron/BrowseComp-Plus",
-      "created_at": "2025-08-08T13:48:09Z",
-      "updated_at": "2026-12-03T23:39:37Z",
-      "category": "deep_research",
-      "categories": [
-        "deep_research",
-        "web_research"
-      ],
-      "use_cases": [
-        "网页搜索",
-        "自主代理",
-        "竞争分析"
       ]
     },
     {
@@ -11874,7 +11874,7 @@
       "topics": [],
       "url": "https://github.com/nickvasilescu/bot-hq",
       "created_at": "2026-11-11T08:23:30Z",
-      "updated_at": "2026-12-10T06:18:26Z",
+      "updated_at": "2026-12-10T22:00:48Z",
       "category": "general",
       "categories": [
         "general"
@@ -12060,7 +12060,7 @@
       "id": 957553693,
       "full_name": "assafelovic/gptr-mcp",
       "description": "MCP server for enabling LLM applications to perform deep research via the MCP protocol",
-      "stars": 382,
+      "stars": 381,
       "forks": 69,
       "language": "Python",
       "topics": [
@@ -12073,13 +12073,39 @@
       ],
       "url": "https://github.com/assafelovic/gptr-mcp",
       "created_at": "2025-03-30T16:47:15Z",
-      "updated_at": "2026-12-08T18:08:04Z",
+      "updated_at": "2026-12-10T21:48:58Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
       ],
       "use_cases": [
         "深度研究"
+      ]
+    },
+    {
+      "id": 1055810335,
+      "full_name": "huggingface/paperswithcode",
+      "description": "This repository hosts the code of Papers with Code, which tracks trending AI research with code, datasets and leaderboards. ",
+      "stars": 381,
+      "forks": 48,
+      "language": "Python",
+      "topics": [
+        "ai-research",
+        "arxiv",
+        "papers",
+        "papers-with-code"
+      ],
+      "url": "https://github.com/huggingface/paperswithcode",
+      "created_at": "2025-09-12T20:59:15Z",
+      "updated_at": "2026-12-11T01:47:58Z",
+      "category": "literature",
+      "categories": [
+        "literature"
+      ],
+      "use_cases": [
+        "学术文献",
+        "资源列表",
+        "代码研究"
       ]
     },
     {
@@ -12104,32 +12130,6 @@
         "深度研究",
         "金融数据",
         "自主代理",
-        "代码研究"
-      ]
-    },
-    {
-      "id": 1055810335,
-      "full_name": "huggingface/paperswithcode",
-      "description": "This repository hosts the code of Papers with Code, which tracks trending AI research with code, datasets and leaderboards. ",
-      "stars": 380,
-      "forks": 48,
-      "language": "Python",
-      "topics": [
-        "ai-research",
-        "arxiv",
-        "papers",
-        "papers-with-code"
-      ],
-      "url": "https://github.com/huggingface/paperswithcode",
-      "created_at": "2025-09-12T20:59:15Z",
-      "updated_at": "2026-12-09T08:48:59Z",
-      "category": "literature",
-      "categories": [
-        "literature"
-      ],
-      "use_cases": [
-        "学术文献",
-        "资源列表",
         "代码研究"
       ]
     },
@@ -12401,11 +12401,31 @@
       ]
     },
     {
+      "id": 1334022816,
+      "full_name": "openJiuwen-ai/sciencediscovery",
+      "description": "ScienceDiscovery is an all‑in‑one agentic workbench built specifically for scientific research.",
+      "stars": 360,
+      "forks": 43,
+      "language": "TypeScript",
+      "topics": [],
+      "url": "https://github.com/openJiuwen-ai/sciencediscovery",
+      "created_at": "2026-08-14T09:38:06Z",
+      "updated_at": "2026-12-11T01:51:09Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "实验自动化"
+      ]
+    },
+    {
       "id": 1394997986,
       "full_name": "mikamikasuki/forest",
       "description": "FOREST is a research agent for long-horizon science, where evidence gets lost, errors compound, and goals drift. It explores ideas, reads literature, forms hypotheses, runs real experiments, analyzes results, revises paths, and builds a full paper—all in an editable graph you can inspect, branch, redirect, with claims and figures linked to evidence",
       "stars": 359,
-      "forks": 64,
+      "forks": 65,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -12510,6 +12530,26 @@
       ]
     },
     {
+      "id": 1471973920,
+      "full_name": "lefttosolve2/open-math-agents",
+      "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+      "stars": 357,
+      "forks": 5009,
+      "language": "Lean",
+      "topics": [],
+      "url": "https://github.com/lefttosolve2/open-math-agents",
+      "created_at": "2026-11-25T15:20:46Z",
+      "updated_at": "2026-12-10T20:31:30Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "实验自动化"
+      ]
+    },
+    {
       "id": 255570866,
       "full_name": "sony/ai-research-code",
       "description": "",
@@ -12592,46 +12632,6 @@
         "深度研究",
         "知识库",
         "自主代理"
-      ]
-    },
-    {
-      "id": 1471973920,
-      "full_name": "lefttosolve2/open-math-agents",
-      "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-      "stars": 356,
-      "forks": 4991,
-      "language": "Lean",
-      "topics": [],
-      "url": "https://github.com/lefttosolve2/open-math-agents",
-      "created_at": "2026-11-25T15:20:46Z",
-      "updated_at": "2026-12-10T12:36:59Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "实验自动化"
-      ]
-    },
-    {
-      "id": 1334022816,
-      "full_name": "openJiuwen-ai/sciencediscovery",
-      "description": "ScienceDiscovery is an all‑in‑one agentic workbench built specifically for scientific research.",
-      "stars": 356,
-      "forks": 43,
-      "language": "TypeScript",
-      "topics": [],
-      "url": "https://github.com/openJiuwen-ai/sciencediscovery",
-      "created_at": "2026-08-14T09:38:06Z",
-      "updated_at": "2026-12-10T14:14:56Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "实验自动化"
       ]
     },
     {
@@ -12774,8 +12774,8 @@
       "id": 1303463449,
       "full_name": "Tencent-Hunyuan/Hyra-results",
       "description": "Research artifacts from Hyra (/ˈhaɪ.rɑː/)",
-      "stars": 340,
-      "forks": 25,
+      "stars": 341,
+      "forks": 26,
       "language": "Python",
       "topics": [
         "agent",
@@ -12788,7 +12788,7 @@
       ],
       "url": "https://github.com/Tencent-Hunyuan/Hyra-results",
       "created_at": "2026-07-17T02:27:25Z",
-      "updated_at": "2026-12-10T08:23:26Z",
+      "updated_at": "2026-12-11T01:58:55Z",
       "category": "general",
       "categories": [
         "general"
@@ -13008,6 +13008,32 @@
       ]
     },
     {
+      "id": 1365284519,
+      "full_name": "kairunwen/Awesome-Robot-Use-Agent",
+      "description": "A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website.",
+      "stars": 323,
+      "forks": 16,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "awesome-list",
+        "robot-use"
+      ],
+      "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
+      "created_at": "2026-09-11T03:55:42Z",
+      "updated_at": "2026-12-10T21:49:40Z",
+      "category": "literature",
+      "categories": [
+        "literature"
+      ],
+      "use_cases": [
+        "学术文献",
+        "自主代理",
+        "资源列表",
+        "竞争分析"
+      ]
+    },
+    {
       "id": 932223285,
       "full_name": "AdamPlatin123/Open-Deep-Research-workflow-on-Dify",
       "description": "Deep Research workflow on Dify: cascaded multi-source search → outline → cited long-form report. Credited in Awesome-Dify-Workflow.",
@@ -13054,32 +13080,6 @@
       ],
       "use_cases": [
         "自主代理"
-      ]
-    },
-    {
-      "id": 1365284519,
-      "full_name": "kairunwen/Awesome-Robot-Use-Agent",
-      "description": "A curated collection of papers, research blogs, open-source tools, benchmarks, and community demos for robot-use agents, including demos powered by GPT-6 Astra. —— Explore our searchable website.",
-      "stars": 322,
-      "forks": 16,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "awesome-list",
-        "robot-use"
-      ],
-      "url": "https://github.com/kairunwen/Awesome-Robot-Use-Agent",
-      "created_at": "2026-09-11T03:55:42Z",
-      "updated_at": "2026-12-10T15:04:31Z",
-      "category": "literature",
-      "categories": [
-        "literature"
-      ],
-      "use_cases": [
-        "学术文献",
-        "自主代理",
-        "资源列表",
-        "竞争分析"
       ]
     },
     {
@@ -13183,7 +13183,7 @@
       "full_name": "Prompthon-IO/agent-systems-handbook",
       "description": "Agent Systems Handbook by Prompthon — A practical AI agents handbook covering agent systems, agentic workflows, LangGraph, MCP/A2A, context engineering, agent memory, evaluation, observability, and multi-agent architecture. Current trend focus: Gemini Interactions API and managed agents, emerging agent runtimes, and production AI workflow patterns.",
       "stars": 316,
-      "forks": 67,
+      "forks": 68,
       "language": "MDX",
       "topics": [
         "a2a",
@@ -13258,7 +13258,7 @@
       "full_name": "langchain-ai/rag-research-agent-template",
       "description": "",
       "stars": 313,
-      "forks": 79,
+      "forks": 78,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/langchain-ai/rag-research-agent-template",
@@ -13480,7 +13480,7 @@
       "id": 1202529786,
       "full_name": "ShZhao27208/Aut_Sci_Write",
       "description": " Academic research skills suite for AI Agent — literature search/download (WoS+Elsevier+Springer), PDF   extraction, figure cropping, review writing, Zotero sync, and PPT/Html generation. ",
-      "stars": 298,
+      "stars": 299,
       "forks": 31,
       "language": "Python",
       "topics": [
@@ -13497,7 +13497,7 @@
       ],
       "url": "https://github.com/ShZhao27208/Aut_Sci_Write",
       "created_at": "2026-04-06T05:47:16Z",
-      "updated_at": "2026-12-09T08:20:40Z",
+      "updated_at": "2026-12-11T01:36:13Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -13671,7 +13671,7 @@
       "full_name": "puppyone-ai/DeepWideResearch",
       "description": "Agentic RAG for any scenario. Customize sources, depth, and width",
       "stars": 290,
-      "forks": 8,
+      "forks": 9,
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -13752,6 +13752,44 @@
       ]
     },
     {
+      "id": 1210177088,
+      "full_name": "byteseek/Mira",
+      "description": "Agent-native investment research workspace for evidence-tracked, refreshable investment theses across equities, earnings, macro, and portfolio review.",
+      "stars": 288,
+      "forks": 45,
+      "language": "Python",
+      "topics": [
+        "agent-workflow",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "decision-log",
+        "earnings-analysis",
+        "equity-research",
+        "evidence-log",
+        "financial-research",
+        "investment-research",
+        "macro-analysis",
+        "market-research",
+        "portfolio-management",
+        "research-workflow",
+        "source-tracking",
+        "thesis-tracking"
+      ],
+      "url": "https://github.com/byteseek/Mira",
+      "created_at": "2026-04-14T06:50:28Z",
+      "updated_at": "2026-12-10T18:45:01Z",
+      "category": "data_research",
+      "categories": [
+        "data_research"
+      ],
+      "use_cases": [
+        "金融数据",
+        "自主代理",
+        "代码研究"
+      ]
+    },
+    {
       "id": 994061888,
       "full_name": "ARUNAGIRINATHAN-K/awesome-ai-agents-2026",
       "description": "Awesome AI Agents for 2026 - 300+ AI Agents, Frameworks & Coding • Creative • Voice • Research • Enterprise. Comparison guides, benchmarks & deep dives",
@@ -13785,44 +13823,6 @@
       ]
     },
     {
-      "id": 1210177088,
-      "full_name": "byteseek/Mira",
-      "description": "Agent-native investment research workspace for evidence-tracked, refreshable investment theses across equities, earnings, macro, and portfolio review.",
-      "stars": 287,
-      "forks": 45,
-      "language": "Python",
-      "topics": [
-        "agent-workflow",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "decision-log",
-        "earnings-analysis",
-        "equity-research",
-        "evidence-log",
-        "financial-research",
-        "investment-research",
-        "macro-analysis",
-        "market-research",
-        "portfolio-management",
-        "research-workflow",
-        "source-tracking",
-        "thesis-tracking"
-      ],
-      "url": "https://github.com/byteseek/Mira",
-      "created_at": "2026-04-14T06:50:28Z",
-      "updated_at": "2026-12-03T20:10:23Z",
-      "category": "data_research",
-      "categories": [
-        "data_research"
-      ],
-      "use_cases": [
-        "金融数据",
-        "自主代理",
-        "代码研究"
-      ]
-    },
-    {
       "id": 1192629876,
       "full_name": "ALAGENT-HKU/x2strategy",
       "description": "Extract structured strategy specifications from quantitative finance research papers — Agent Skill for GitHub Copilot & Claude Code",
@@ -13850,7 +13850,7 @@
       "id": 1185162676,
       "full_name": "InternScience/ResearchClawBench",
       "description": "(AAAI 2027) 🦞 ResearchClawBench: Evaluating AI Agents for Automated Research from Re-Discovery to New-Discovery",
-      "stars": 285,
+      "stars": 286,
       "forks": 30,
       "language": "Jupyter Notebook",
       "topics": [
@@ -13877,7 +13877,7 @@
       ],
       "url": "https://github.com/InternScience/ResearchClawBench",
       "created_at": "2026-03-18T09:53:11Z",
-      "updated_at": "2026-12-03T05:18:00Z",
+      "updated_at": "2026-12-10T21:35:58Z",
       "category": "general",
       "categories": [
         "general"
@@ -14712,32 +14712,11 @@
       ]
     },
     {
-      "id": 1192497887,
-      "full_name": "andrehuang/academic-writing-agents",
-      "description": "Claude Code plugin: multi-agent orchestrator with 10 specialist agents for academic writing review, research, drafting, and polishing",
-      "stars": 259,
-      "forks": 26,
-      "language": "",
-      "topics": [],
-      "url": "https://github.com/andrehuang/academic-writing-agents",
-      "created_at": "2026-03-26T09:23:05Z",
-      "updated_at": "2026-12-10T05:19:50Z",
-      "category": "literature",
-      "categories": [
-        "literature"
-      ],
-      "use_cases": [
-        "学术文献",
-        "自主代理",
-        "代码研究"
-      ]
-    },
-    {
       "id": 1292263276,
       "full_name": "KalarisLabs/research-agent-skills",
       "description": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
-      "stars": 259,
-      "forks": 27,
+      "stars": 261,
+      "forks": 28,
       "language": "Python",
       "topics": [
         "academic-research",
@@ -14763,7 +14742,7 @@
       ],
       "url": "https://github.com/KalarisLabs/research-agent-skills",
       "created_at": "2026-07-07T11:55:58Z",
-      "updated_at": "2026-12-09T21:12:45Z",
+      "updated_at": "2026-12-10T20:37:10Z",
       "category": "literature",
       "categories": [
         "literature",
@@ -14773,6 +14752,27 @@
         "学术文献",
         "自主代理",
         "实验自动化",
+        "代码研究"
+      ]
+    },
+    {
+      "id": 1192497887,
+      "full_name": "andrehuang/academic-writing-agents",
+      "description": "Claude Code plugin: multi-agent orchestrator with 10 specialist agents for academic writing review, research, drafting, and polishing",
+      "stars": 259,
+      "forks": 26,
+      "language": "",
+      "topics": [],
+      "url": "https://github.com/andrehuang/academic-writing-agents",
+      "created_at": "2026-03-26T09:23:05Z",
+      "updated_at": "2026-12-10T05:19:50Z",
+      "category": "literature",
+      "categories": [
+        "literature"
+      ],
+      "use_cases": [
+        "学术文献",
+        "自主代理",
         "代码研究"
       ]
     },
@@ -15828,31 +15828,11 @@
       ]
     },
     {
-      "id": 1176593706,
-      "full_name": "kaminocorp/hermes-alpha",
-      "description": "Cloud deployed version of the Nous Research Hermes agent",
-      "stars": 236,
-      "forks": 33,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/kaminocorp/hermes-alpha",
-      "created_at": "2026-03-09T07:12:33Z",
-      "updated_at": "2026-11-15T09:09:11Z",
-      "category": "data_research",
-      "categories": [
-        "data_research"
-      ],
-      "use_cases": [
-        "金融数据",
-        "自主代理"
-      ]
-    },
-    {
       "id": 1465588420,
       "full_name": "TalyxTerminal/TalyxTerminal",
       "description": "A local, open financial terminal: charts, quant research and an AI agent, built from modules. Build limitless. Join our Discord: https://discord.gg/7GZ87RJ8CU",
-      "stars": 235,
-      "forks": 42,
+      "stars": 238,
+      "forks": 43,
       "language": "Python",
       "topics": [
         "ai-agent",
@@ -15870,7 +15850,27 @@
       ],
       "url": "https://github.com/TalyxTerminal/TalyxTerminal",
       "created_at": "2026-11-20T15:25:30Z",
-      "updated_at": "2026-12-10T15:42:07Z",
+      "updated_at": "2026-12-11T01:25:47Z",
+      "category": "data_research",
+      "categories": [
+        "data_research"
+      ],
+      "use_cases": [
+        "金融数据",
+        "自主代理"
+      ]
+    },
+    {
+      "id": 1176593706,
+      "full_name": "kaminocorp/hermes-alpha",
+      "description": "Cloud deployed version of the Nous Research Hermes agent",
+      "stars": 236,
+      "forks": 33,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/kaminocorp/hermes-alpha",
+      "created_at": "2026-03-09T07:12:33Z",
+      "updated_at": "2026-11-15T09:09:11Z",
       "category": "data_research",
       "categories": [
         "data_research"
@@ -16205,26 +16205,6 @@
       ]
     },
     {
-      "id": 1209078916,
-      "full_name": "STRYXTN/awesome-ai-research-writing",
-      "description": "来自顶尖研究机构的 AI 论文写作 Prompt 模板库与 Agent Skills 集合 ✨",
-      "stars": 223,
-      "forks": 15,
-      "language": "HTML",
-      "topics": [],
-      "url": "https://github.com/STRYXTN/awesome-ai-research-writing",
-      "created_at": "2026-04-13T04:27:28Z",
-      "updated_at": "2026-12-09T14:48:10Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "资源列表"
-      ]
-    },
-    {
       "id": 1225049374,
       "full_name": "zubair-trabzada/ai-realestate-claude",
       "description": "AI real estate research engine for Claude Code. Analyze properties across comps, rental income, neighborhood, investment potential & market conditions. Residential, commercial, flip, BRRRR analysis + PDF reports. 15 skills, 5 agents. Not investment advice.",
@@ -16243,6 +16223,26 @@
         "金融数据",
         "自主代理",
         "代码研究"
+      ]
+    },
+    {
+      "id": 1209078916,
+      "full_name": "STRYXTN/awesome-ai-research-writing",
+      "description": "来自顶尖研究机构的 AI 论文写作 Prompt 模板库与 Agent Skills 集合 ✨",
+      "stars": 222,
+      "forks": 15,
+      "language": "HTML",
+      "topics": [],
+      "url": "https://github.com/STRYXTN/awesome-ai-research-writing",
+      "created_at": "2026-04-13T04:27:28Z",
+      "updated_at": "2026-12-11T00:41:35Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "资源列表"
       ]
     },
     {
@@ -16371,13 +16371,13 @@
       "id": 1103435383,
       "full_name": "dair-ai/m2-deep-research",
       "description": "Deep research agents using MiniMax M2.1 interleaved thinking",
-      "stars": 220,
+      "stars": 219,
       "forks": 27,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/dair-ai/m2-deep-research",
       "created_at": "2025-11-24T21:43:04Z",
-      "updated_at": "2026-11-25T20:55:57Z",
+      "updated_at": "2026-12-10T22:45:11Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -16793,6 +16793,47 @@
       ]
     },
     {
+      "id": 1431950299,
+      "full_name": "rtmandreyev/construct",
+      "description": "Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.",
+      "stars": 211,
+      "forks": 20,
+      "language": "Python",
+      "topics": [
+        "3d-printing",
+        "3d-visualization",
+        "agent-based-modeling",
+        "agent-skills",
+        "ai-agents",
+        "blender-addon",
+        "cad",
+        "claude-code",
+        "game-assets",
+        "gltf",
+        "godot",
+        "hologram",
+        "llm",
+        "mcp",
+        "netlogo",
+        "procedural-generation",
+        "provenance",
+        "python",
+        "webgl",
+        "world-building"
+      ],
+      "url": "https://github.com/rtmandreyev/construct",
+      "created_at": "2026-10-24T07:55:36Z",
+      "updated_at": "2026-12-10T21:40:31Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "代码研究"
+      ]
+    },
+    {
       "id": 1025981460,
       "full_name": "VAMFI/claude-user-memory",
       "description": " Autonomous agent substrate for Claude Code CLI. Research→Plan→Implement workflows with quality gates, TDD   enforcement, and multi-agent coordination. 4.8-5.5x faster development. Built on Anthropic's engineering research.",
@@ -16925,47 +16966,6 @@
         "学术文献",
         "自主代理",
         "资源列表",
-        "代码研究"
-      ]
-    },
-    {
-      "id": 1431950299,
-      "full_name": "rtmandreyev/construct",
-      "description": "Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.",
-      "stars": 208,
-      "forks": 20,
-      "language": "Python",
-      "topics": [
-        "3d-printing",
-        "3d-visualization",
-        "agent-based-modeling",
-        "agent-skills",
-        "ai-agents",
-        "blender-addon",
-        "cad",
-        "claude-code",
-        "game-assets",
-        "gltf",
-        "godot",
-        "hologram",
-        "llm",
-        "mcp",
-        "netlogo",
-        "procedural-generation",
-        "provenance",
-        "python",
-        "webgl",
-        "world-building"
-      ],
-      "url": "https://github.com/rtmandreyev/construct",
-      "created_at": "2026-10-24T07:55:36Z",
-      "updated_at": "2026-12-10T13:33:46Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
         "代码研究"
       ]
     },
@@ -17180,6 +17180,25 @@
       ]
     },
     {
+      "id": 1420859844,
+      "full_name": "NineAbyss/OR-License",
+      "description": "Can LLM agents do the work of an operations research practitioner, without an expert reformulating the problem first?",
+      "stars": 203,
+      "forks": 2,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/NineAbyss/OR-License",
+      "created_at": "2026-10-15T14:26:00Z",
+      "updated_at": "2026-12-10T18:10:34Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 1410334976,
       "full_name": "appletea233/OneSearch-VL",
       "description": "A unified multimodal deep research agent for images and videos, with open models, datasets, and training and evaluation code.",
@@ -17227,25 +17246,6 @@
       ],
       "categories": [
         "literature"
-      ]
-    },
-    {
-      "id": 1420859844,
-      "full_name": "NineAbyss/OR-License",
-      "description": "Can LLM agents do the work of an operations research practitioner, without an expert reformulating the problem first?",
-      "stars": 201,
-      "forks": 2,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/NineAbyss/OR-License",
-      "created_at": "2026-10-15T14:26:00Z",
-      "updated_at": "2026-12-10T16:20:18Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
       ]
     },
     {
@@ -17304,6 +17304,26 @@
       ],
       "use_cases": [
         "自主代理"
+      ]
+    },
+    {
+      "id": 1257121594,
+      "full_name": "BAIKEMARK/happy-figure-skill",
+      "description": "Happy Figure Agent Skill for generating structured scientific figure prompts from research content.",
+      "stars": 200,
+      "forks": 14,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/BAIKEMARK/happy-figure-skill",
+      "created_at": "2026-06-02T11:38:23Z",
+      "updated_at": "2026-12-11T02:23:10Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "实验自动化"
       ]
     },
     {
@@ -17430,26 +17450,6 @@
       ]
     },
     {
-      "id": 1257121594,
-      "full_name": "BAIKEMARK/happy-figure-skill",
-      "description": "Happy Figure Agent Skill for generating structured scientific figure prompts from research content.",
-      "stars": 196,
-      "forks": 14,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/BAIKEMARK/happy-figure-skill",
-      "created_at": "2026-06-02T11:38:23Z",
-      "updated_at": "2026-12-10T16:36:27Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "实验自动化"
-      ]
-    },
-    {
       "id": 1105111815,
       "full_name": "AI4Scientist/awesome-autoresearch",
       "description": "A curated list of awesome autonomous researcher frameworks",
@@ -17506,6 +17506,32 @@
       "use_cases": [
         "金融数据",
         "自主代理"
+      ]
+    },
+    {
+      "id": 1428284146,
+      "full_name": "NousResearch/hermes-labs-plugins",
+      "description": "⚗ Experimental Hermes Agent plugins built by Nous Research but not supported: community tier in the plugin catalog, up for adoption.",
+      "stars": 194,
+      "forks": 56,
+      "language": "Python",
+      "topics": [
+        "experimental",
+        "hermes",
+        "hermes-agent",
+        "nous-research",
+        "plugins"
+      ],
+      "url": "https://github.com/NousResearch/hermes-labs-plugins",
+      "created_at": "2026-10-21T11:26:28Z",
+      "updated_at": "2026-12-10T19:58:07Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "实验自动化"
       ]
     },
     {
@@ -17598,32 +17624,6 @@
       ],
       "use_cases": [
         "通用研究"
-      ]
-    },
-    {
-      "id": 1428284146,
-      "full_name": "NousResearch/hermes-labs-plugins",
-      "description": "⚗ Experimental Hermes Agent plugins built by Nous Research but not supported: community tier in the plugin catalog, up for adoption.",
-      "stars": 193,
-      "forks": 56,
-      "language": "Python",
-      "topics": [
-        "experimental",
-        "hermes",
-        "hermes-agent",
-        "nous-research",
-        "plugins"
-      ],
-      "url": "https://github.com/NousResearch/hermes-labs-plugins",
-      "created_at": "2026-10-21T11:26:28Z",
-      "updated_at": "2026-12-09T20:31:55Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "实验自动化"
       ]
     },
     {
@@ -17926,7 +17926,7 @@
       "id": 1338086501,
       "full_name": "SeanEllyJames/deep-research-skill",
       "description": "让AI Agent 做真正会思考，有判断的深度调研，而不是会摆信息的汇总报告。一个即插即用的 skill 文件。",
-      "stars": 187,
+      "stars": 188,
       "forks": 0,
       "language": "",
       "topics": [
@@ -17942,7 +17942,7 @@
       ],
       "url": "https://github.com/SeanEllyJames/deep-research-skill",
       "created_at": "2026-08-18T07:04:01Z",
-      "updated_at": "2026-12-02T23:47:16Z",
+      "updated_at": "2026-12-10T19:09:53Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
@@ -17950,6 +17950,25 @@
       "use_cases": [
         "自主代理",
         "代码研究"
+      ]
+    },
+    {
+      "id": 1479951668,
+      "full_name": "tobi/dgx-station-autoresearch",
+      "description": "Autoresearched Rust + SM103 CUDA LLM inference engine for NVIDIA DGX Station GB300",
+      "stars": 188,
+      "forks": 20,
+      "language": "Rust",
+      "topics": [],
+      "url": "https://github.com/tobi/dgx-station-autoresearch",
+      "created_at": "2026-12-01T22:26:35Z",
+      "updated_at": "2026-12-10T21:11:09Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "通用研究"
       ]
     },
     {
@@ -18077,22 +18096,23 @@
       ]
     },
     {
-      "id": 1479951668,
-      "full_name": "tobi/dgx-station-autoresearch",
-      "description": "Autoresearched Rust + SM103 CUDA LLM inference engine for NVIDIA DGX Station GB300",
+      "id": 1410177446,
+      "full_name": "frypan05/philosopher-OKF",
+      "description": "Agent skill that turns any topic into one self-contained HTML study page: minimal, light focused, research-paper styled.",
       "stars": 187,
-      "forks": 20,
-      "language": "Rust",
+      "forks": 19,
+      "language": "HTML",
       "topics": [],
-      "url": "https://github.com/tobi/dgx-station-autoresearch",
-      "created_at": "2026-12-01T22:26:35Z",
-      "updated_at": "2026-12-10T01:58:55Z",
-      "category": "general",
+      "url": "https://github.com/frypan05/philosopher-OKF",
+      "created_at": "2026-10-08T11:00:12Z",
+      "updated_at": "2026-12-10T23:51:47Z",
+      "category": "literature",
       "categories": [
-        "general"
+        "literature"
       ],
       "use_cases": [
-        "通用研究"
+        "学术文献",
+        "自主代理"
       ]
     },
     {
@@ -18191,26 +18211,6 @@
         "学术文献",
         "自主代理",
         "代码研究"
-      ]
-    },
-    {
-      "id": 1410177446,
-      "full_name": "frypan05/philosopher-OKF",
-      "description": "Agent skill that turns any topic into one self-contained HTML study page: minimal, light focused, research-paper styled.",
-      "stars": 185,
-      "forks": 19,
-      "language": "HTML",
-      "topics": [],
-      "url": "https://github.com/frypan05/philosopher-OKF",
-      "created_at": "2026-10-08T11:00:12Z",
-      "updated_at": "2026-12-10T15:10:36Z",
-      "category": "literature",
-      "categories": [
-        "literature"
-      ],
-      "use_cases": [
-        "学术文献",
-        "自主代理"
       ]
     },
     {
@@ -18729,6 +18729,26 @@
       ]
     },
     {
+      "id": 973726126,
+      "full_name": "cxbxmxcx/AI-Agent-Workflows",
+      "description": "This repository is for the book - Build a Deep Research Agent from Scratch (working title)",
+      "stars": 174,
+      "forks": 95,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/cxbxmxcx/AI-Agent-Workflows",
+      "created_at": "2025-04-27T15:58:09Z",
+      "updated_at": "2026-12-10T18:41:02Z",
+      "category": "deep_research",
+      "categories": [
+        "deep_research"
+      ],
+      "use_cases": [
+        "深度研究",
+        "自主代理"
+      ]
+    },
+    {
       "id": 970331679,
       "full_name": "InterfazeAI/deep-research",
       "description": "An OpenSource Deep Research library with reasoning",
@@ -18792,26 +18812,6 @@
       ]
     },
     {
-      "id": 973726126,
-      "full_name": "cxbxmxcx/AI-Agent-Workflows",
-      "description": "This repository is for the book - Build a Deep Research Agent from Scratch (working title)",
-      "stars": 173,
-      "forks": 94,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/cxbxmxcx/AI-Agent-Workflows",
-      "created_at": "2025-04-27T15:58:09Z",
-      "updated_at": "2026-12-09T10:34:16Z",
-      "category": "deep_research",
-      "categories": [
-        "deep_research"
-      ],
-      "use_cases": [
-        "深度研究",
-        "自主代理"
-      ]
-    },
-    {
       "id": 1108868729,
       "full_name": "InternScience/SGI-Bench",
       "description": "Probing Scientific General Intelligence of LLMs with Scientist-Aligned Workflows",
@@ -18853,6 +18853,37 @@
         "AI 训练",
         "代码研究",
         "竞争分析"
+      ]
+    },
+    {
+      "id": 1292197111,
+      "full_name": "markfulton/claude-antigravity-agents",
+      "description": "A Claude Code skill that delegates coding, review, analysis, and research jobs to Google Antigravity CLI (agy) sub-agents — save tokens, use a second model, work in parallel.",
+      "stars": 172,
+      "forks": 37,
+      "language": "",
+      "topics": [
+        "agentic",
+        "ai-agents",
+        "anthropic",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-skill",
+        "cli",
+        "gemini",
+        "subagents"
+      ],
+      "url": "https://github.com/markfulton/claude-antigravity-agents",
+      "created_at": "2026-07-07T11:02:47Z",
+      "updated_at": "2026-12-10T22:47:11Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "代码研究"
       ]
     },
     {
@@ -18912,27 +18943,22 @@
       ]
     },
     {
-      "id": 1292197111,
-      "full_name": "markfulton/claude-antigravity-agents",
-      "description": "A Claude Code skill that delegates coding, review, analysis, and research jobs to Google Antigravity CLI (agy) sub-agents — save tokens, use a second model, work in parallel.",
+      "id": 1423989451,
+      "full_name": "HKUSTDial/Ducktor",
+      "description": "补全你在vibe research 中缺失的知识闭环，希望你能和你的agent 一起进化",
       "stars": 171,
-      "forks": 37,
-      "language": "",
+      "forks": 4,
+      "language": "JavaScript",
       "topics": [
-        "agentic",
-        "ai-agents",
-        "anthropic",
-        "antigravity",
-        "claude",
         "claude-code",
-        "claude-skill",
-        "cli",
-        "gemini",
-        "subagents"
+        "claude-code-plugin",
+        "codex",
+        "graduate-students",
+        "research"
       ],
-      "url": "https://github.com/markfulton/claude-antigravity-agents",
-      "created_at": "2026-07-07T11:02:47Z",
-      "updated_at": "2026-12-10T11:52:57Z",
+      "url": "https://github.com/HKUSTDial/Ducktor",
+      "created_at": "2026-10-18T04:32:41Z",
+      "updated_at": "2026-12-10T20:53:09Z",
       "category": "general",
       "categories": [
         "general"
@@ -19063,32 +19089,6 @@
       ],
       "use_cases": [
         "自主代理"
-      ]
-    },
-    {
-      "id": 1423989451,
-      "full_name": "HKUSTDial/Ducktor",
-      "description": "补全你在vibe research 中缺失的知识闭环，希望你能和你的agent 一起进化",
-      "stars": 169,
-      "forks": 4,
-      "language": "JavaScript",
-      "topics": [
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "graduate-students",
-        "research"
-      ],
-      "url": "https://github.com/HKUSTDial/Ducktor",
-      "created_at": "2026-10-18T04:32:41Z",
-      "updated_at": "2026-12-10T16:27:17Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "代码研究"
       ]
     },
     {
@@ -19528,6 +19528,30 @@
       ]
     },
     {
+      "id": 904835981,
+      "full_name": "ibm-granite-community/granite-retrieval-agent",
+      "description": "Build Research and Rag agents with Granite on your laptop",
+      "stars": 158,
+      "forks": 51,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "granite",
+        "rag"
+      ],
+      "url": "https://github.com/ibm-granite-community/granite-retrieval-agent",
+      "created_at": "2024-12-17T16:36:07Z",
+      "updated_at": "2026-12-10T17:37:35Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "知识库",
+        "自主代理"
+      ]
+    },
+    {
       "id": 1187932438,
       "full_name": "artemiimillier/bulletproof",
       "description": "Turns AI agents from chaotic code generators into disciplined engineers. 12-stage workflow from research to production.",
@@ -19609,30 +19633,6 @@
         "学术文献",
         "自主代理",
         "资源列表"
-      ]
-    },
-    {
-      "id": 904835981,
-      "full_name": "ibm-granite-community/granite-retrieval-agent",
-      "description": "Build Research and Rag agents with Granite on your laptop",
-      "stars": 157,
-      "forks": 51,
-      "language": "Python",
-      "topics": [
-        "agent",
-        "granite",
-        "rag"
-      ],
-      "url": "https://github.com/ibm-granite-community/granite-retrieval-agent",
-      "created_at": "2024-12-17T16:36:07Z",
-      "updated_at": "2026-11-14T18:11:36Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "知识库",
-        "自主代理"
       ]
     },
     {
@@ -20351,6 +20351,30 @@
       ]
     },
     {
+      "id": 840007159,
+      "full_name": "METR/vivaria",
+      "description": "Vivaria is METR's tool for running evaluations and conducting agent elicitation research.",
+      "stars": 146,
+      "forks": 41,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-evaluation",
+        "elicitation",
+        "evals"
+      ],
+      "url": "https://github.com/METR/vivaria",
+      "created_at": "2024-08-08T19:16:00Z",
+      "updated_at": "2026-12-11T01:48:05Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 1020691878,
       "full_name": "Marverlises/Paper-Agent-Zotero",
       "description": "Your personal AI research assistant that serves you a daily dose of arXiv papers, tailored to your interests from Zotero or the pdfs from your local folder.",
@@ -20369,30 +20393,6 @@
       ],
       "categories": [
         "literature"
-      ]
-    },
-    {
-      "id": 840007159,
-      "full_name": "METR/vivaria",
-      "description": "Vivaria is METR's tool for running evaluations and conducting agent elicitation research.",
-      "stars": 145,
-      "forks": 41,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "ai-evaluation",
-        "elicitation",
-        "evals"
-      ],
-      "url": "https://github.com/METR/vivaria",
-      "created_at": "2024-08-08T19:16:00Z",
-      "updated_at": "2026-11-17T04:07:30Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
       ]
     },
     {
@@ -20420,6 +20420,43 @@
       "use_cases": [
         "金融数据",
         "自主代理"
+      ]
+    },
+    {
+      "id": 1312144195,
+      "full_name": "osintshifu/awesome-osint-repos",
+      "description": "Continuously updated catalogue of open-source OSINT tools, skills, plugins, MCP servers, and agentic integrations.",
+      "stars": 145,
+      "forks": 21,
+      "language": "Python",
+      "topics": [
+        "ai-osint",
+        "ai-scraping",
+        "awesome",
+        "awesome-list",
+        "deep-research",
+        "deep-research-agent",
+        "forensics",
+        "investigation",
+        "osint",
+        "osint-framework",
+        "osint-mcp",
+        "osint-skills",
+        "osint-tools",
+        "recon",
+        "resources",
+        "social-media"
+      ],
+      "url": "https://github.com/osintshifu/awesome-osint-repos",
+      "created_at": "2026-07-25T16:40:07Z",
+      "updated_at": "2026-12-11T02:08:55Z",
+      "category": "deep_research",
+      "categories": [
+        "deep_research"
+      ],
+      "use_cases": [
+        "自主代理",
+        "资源列表"
       ]
     },
     {
@@ -20469,40 +20506,24 @@
       ]
     },
     {
-      "id": 1312144195,
-      "full_name": "osintshifu/awesome-osint-repos",
-      "description": "Continuously updated catalogue of open-source OSINT tools, skills, plugins, MCP servers, and agentic integrations.",
+      "id": 1210271556,
+      "full_name": "simplexai-labs/LiteResearcher",
+      "description": "[COLM 2026] A Scalable Agentic RL Training Framework for Deep Research Agent",
       "stars": 144,
-      "forks": 21,
+      "forks": 6,
       "language": "Python",
-      "topics": [
-        "ai-osint",
-        "ai-scraping",
-        "awesome",
-        "awesome-list",
-        "deep-research",
-        "deep-research-agent",
-        "forensics",
-        "investigation",
-        "osint",
-        "osint-framework",
-        "osint-mcp",
-        "osint-skills",
-        "osint-tools",
-        "recon",
-        "resources",
-        "social-media"
-      ],
-      "url": "https://github.com/osintshifu/awesome-osint-repos",
-      "created_at": "2026-07-25T16:40:07Z",
-      "updated_at": "2026-12-09T18:11:44Z",
+      "topics": [],
+      "url": "https://github.com/simplexai-labs/LiteResearcher",
+      "created_at": "2026-04-14T08:47:44Z",
+      "updated_at": "2026-12-10T18:30:58Z",
       "category": "deep_research",
       "categories": [
         "deep_research"
       ],
       "use_cases": [
+        "深度研究",
         "自主代理",
-        "资源列表"
+        "AI 训练"
       ]
     },
     {
@@ -20553,27 +20574,6 @@
         "general"
       ],
       "use_cases": [
-        "自主代理",
-        "AI 训练"
-      ]
-    },
-    {
-      "id": 1210271556,
-      "full_name": "simplexai-labs/LiteResearcher",
-      "description": "[COLM 2026] A Scalable Agentic RL Training Framework for Deep Research Agent",
-      "stars": 143,
-      "forks": 6,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/simplexai-labs/LiteResearcher",
-      "created_at": "2026-04-14T08:47:44Z",
-      "updated_at": "2026-12-09T21:23:53Z",
-      "category": "deep_research",
-      "categories": [
-        "deep_research"
-      ],
-      "use_cases": [
-        "深度研究",
         "自主代理",
         "AI 训练"
       ]
@@ -20778,6 +20778,43 @@
       ]
     },
     {
+      "id": 1222890567,
+      "full_name": "hyperfx-ai/marketing-skills",
+      "description": "Marketing skills for AI agents — paid ads, social media, SEO, competitor research, creative generation, email, analytics, and more. Powered by Hyper MCP.",
+      "stars": 141,
+      "forks": 27,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "google-ads",
+        "hermes",
+        "marketing",
+        "mcp",
+        "meta-ads",
+        "openclaw",
+        "seo"
+      ],
+      "url": "https://github.com/hyperfx-ai/marketing-skills",
+      "created_at": "2026-04-27T20:08:18Z",
+      "updated_at": "2026-12-11T02:17:06Z",
+      "category": "data_research",
+      "categories": [
+        "data_research"
+      ],
+      "use_cases": [
+        "金融数据",
+        "自主代理",
+        "代码研究",
+        "竞争分析"
+      ]
+    },
+    {
       "id": 926359826,
       "full_name": "grapeot/deep_research_agent",
       "description": "An Agentic Deep Research Assistant similar to Gemini and OpenAI Deep Research",
@@ -20860,43 +20897,6 @@
         "自主代理",
         "资源列表",
         "代码研究"
-      ]
-    },
-    {
-      "id": 1222890567,
-      "full_name": "hyperfx-ai/marketing-skills",
-      "description": "Marketing skills for AI agents — paid ads, social media, SEO, competitor research, creative generation, email, analytics, and more. Powered by Hyper MCP.",
-      "stars": 140,
-      "forks": 26,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "google-ads",
-        "hermes",
-        "marketing",
-        "mcp",
-        "meta-ads",
-        "openclaw",
-        "seo"
-      ],
-      "url": "https://github.com/hyperfx-ai/marketing-skills",
-      "created_at": "2026-04-27T20:08:18Z",
-      "updated_at": "2026-12-10T15:21:18Z",
-      "category": "data_research",
-      "categories": [
-        "data_research"
-      ],
-      "use_cases": [
-        "金融数据",
-        "自主代理",
-        "代码研究",
-        "竞争分析"
       ]
     },
     {
@@ -21132,7 +21132,7 @@
       ],
       "url": "https://github.com/Drix10/ai-resources",
       "created_at": "2024-11-12T18:34:01Z",
-      "updated_at": "2026-12-10T12:13:54Z",
+      "updated_at": "2026-12-10T19:54:48Z",
       "category": "knowledge_base",
       "categories": [
         "knowledge_base"
@@ -21515,6 +21515,25 @@
       ]
     },
     {
+      "id": 1449896964,
+      "full_name": "wrencanfly/research-loop-skills",
+      "description": "Evidence-first skills for agentic research: frame, gather evidence, test, verify, and synthesize.",
+      "stars": 131,
+      "forks": 11,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/wrencanfly/research-loop-skills",
+      "created_at": "2026-11-08T02:05:35Z",
+      "updated_at": "2026-12-11T02:13:20Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 1308263428,
       "full_name": "rekursiv-ai/trackinizer",
       "description": "Epistemological database for agent and human efforts, beliefs, and findings.",
@@ -21882,6 +21901,34 @@
       ]
     },
     {
+      "id": 999229435,
+      "full_name": "taylorwilsdon/quantconnect-mcp",
+      "description": "QuantConnect Algorithmic Trading Platform Orchestration MCP - Agentic LLM Driven Trading Strategy Design, Research & Implementation",
+      "stars": 127,
+      "forks": 32,
+      "language": "Python",
+      "topics": [
+        "lean-engine",
+        "quantconnect",
+        "quantitative-finance",
+        "stock-indicators",
+        "trading",
+        "trading-algorithms",
+        "trading-platform"
+      ],
+      "url": "https://github.com/taylorwilsdon/quantconnect-mcp",
+      "created_at": "2025-06-10T00:10:54Z",
+      "updated_at": "2026-12-10T21:44:19Z",
+      "category": "data_research",
+      "categories": [
+        "data_research"
+      ],
+      "use_cases": [
+        "金融数据",
+        "自主代理"
+      ]
+    },
+    {
       "id": 1453620226,
       "full_name": "KenjiIra5580/openai-o3-deep-research-applepay-vcc",
       "description": "⚡ 2026 实战指南：手把手教你用 CoreGold 商业 VCC + Apple Pay 开通 OpenAI o3 / Deep Research",
@@ -21903,34 +21950,6 @@
       ],
       "use_cases": [
         "深度研究"
-      ]
-    },
-    {
-      "id": 999229435,
-      "full_name": "taylorwilsdon/quantconnect-mcp",
-      "description": "QuantConnect Algorithmic Trading Platform Orchestration MCP - Agentic LLM Driven Trading Strategy Design, Research & Implementation",
-      "stars": 126,
-      "forks": 32,
-      "language": "Python",
-      "topics": [
-        "lean-engine",
-        "quantconnect",
-        "quantitative-finance",
-        "stock-indicators",
-        "trading",
-        "trading-algorithms",
-        "trading-platform"
-      ],
-      "url": "https://github.com/taylorwilsdon/quantconnect-mcp",
-      "created_at": "2025-06-10T00:10:54Z",
-      "updated_at": "2026-12-09T08:53:18Z",
-      "category": "data_research",
-      "categories": [
-        "data_research"
-      ],
-      "use_cases": [
-        "金融数据",
-        "自主代理"
       ]
     },
     {
@@ -22101,6 +22120,38 @@
       ]
     },
     {
+      "id": 1253258627,
+      "full_name": "O0000-code/awesome-academic-skills",
+      "description": "An index of Claude and agent skills for academic work, from literature search to peer review. Organized by where each skill fits in the research lifecycle; each entry notes its license and what it runs. CC0.",
+      "stars": 125,
+      "forks": 22,
+      "language": "Python",
+      "topics": [
+        "academic",
+        "academic-skills",
+        "agent-skills",
+        "awesome",
+        "awesome-list",
+        "claude",
+        "claude-code",
+        "llm",
+        "research"
+      ],
+      "url": "https://github.com/O0000-code/awesome-academic-skills",
+      "created_at": "2026-05-29T09:38:08Z",
+      "updated_at": "2026-12-10T20:45:47Z",
+      "category": "literature",
+      "categories": [
+        "literature"
+      ],
+      "use_cases": [
+        "学术文献",
+        "自主代理",
+        "资源列表",
+        "代码研究"
+      ]
+    },
+    {
       "id": 414507877,
       "full_name": "TARTRL/TiKick",
       "description": "Learning-based agent for Google Research Football (足球游戏智能体)",
@@ -22189,38 +22240,6 @@
       ],
       "use_cases": [
         "自主代理",
-        "代码研究"
-      ]
-    },
-    {
-      "id": 1253258627,
-      "full_name": "O0000-code/awesome-academic-skills",
-      "description": "An index of Claude and agent skills for academic work, from literature search to peer review. Organized by where each skill fits in the research lifecycle; each entry notes its license and what it runs. CC0.",
-      "stars": 123,
-      "forks": 22,
-      "language": "Python",
-      "topics": [
-        "academic",
-        "academic-skills",
-        "agent-skills",
-        "awesome",
-        "awesome-list",
-        "claude",
-        "claude-code",
-        "llm",
-        "research"
-      ],
-      "url": "https://github.com/O0000-code/awesome-academic-skills",
-      "created_at": "2026-05-29T09:38:08Z",
-      "updated_at": "2026-12-09T14:52:52Z",
-      "category": "literature",
-      "categories": [
-        "literature"
-      ],
-      "use_cases": [
-        "学术文献",
-        "自主代理",
-        "资源列表",
         "代码研究"
       ]
     },
@@ -22850,25 +22869,6 @@
       ]
     },
     {
-      "id": 1449896964,
-      "full_name": "wrencanfly/research-loop-skills",
-      "description": "Evidence-first skills for agentic research: frame, gather evidence, test, verify, and synthesize.",
-      "stars": 119,
-      "forks": 10,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/wrencanfly/research-loop-skills",
-      "created_at": "2026-11-08T02:05:35Z",
-      "updated_at": "2026-12-10T15:05:25Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
-      ]
-    },
-    {
       "id": 940116423,
       "full_name": "aws-samples/sample-bedrock-deep-researcher",
       "description": "Researcher Agent to write blog posts/ articles using Amazon Bedrock and websearch.",
@@ -23024,6 +23024,47 @@
         "general"
       ],
       "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
+      "id": 1238532570,
+      "full_name": "Weaxs/stock-analysis-plugin",
+      "description": "Stock research toolkit for AI agents — 73 tools + 21 skills for analysis, screening & backtesting across A/HK/US/JP/KR/TW markets. Works with Pi Agent, Hermes, OpenClaw, DeepSeek Harness (dsh) and any MCP client.",
+      "stars": 116,
+      "forks": 20,
+      "language": "Python",
+      "topics": [
+        "a-shares",
+        "ai-agent",
+        "akshare",
+        "algorithmic-trading",
+        "backtesting",
+        "deepseek-harness",
+        "dsh-plugin",
+        "factor-investing",
+        "hermes-agent",
+        "hk-stocks",
+        "mcp-server",
+        "openclaw",
+        "pi-agent",
+        "quantitative-finance",
+        "stock-analysis",
+        "stock-screener",
+        "technical-analysis",
+        "tushare",
+        "us-stocks",
+        "yfinance"
+      ],
+      "url": "https://github.com/Weaxs/stock-analysis-plugin",
+      "created_at": "2026-05-14T07:51:12Z",
+      "updated_at": "2026-12-11T01:46:41Z",
+      "category": "data_research",
+      "categories": [
+        "data_research"
+      ],
+      "use_cases": [
+        "金融数据",
         "自主代理"
       ]
     },
@@ -23184,47 +23225,6 @@
       ]
     },
     {
-      "id": 1238532570,
-      "full_name": "Weaxs/stock-analysis-plugin",
-      "description": "Stock research toolkit for AI agents — 73 tools + 21 skills for analysis, screening & backtesting across A/HK/US/JP/KR/TW markets. Works with Pi Agent, Hermes, OpenClaw, DeepSeek Harness (dsh) and any MCP client.",
-      "stars": 114,
-      "forks": 20,
-      "language": "Python",
-      "topics": [
-        "a-shares",
-        "ai-agent",
-        "akshare",
-        "algorithmic-trading",
-        "backtesting",
-        "deepseek-harness",
-        "dsh-plugin",
-        "factor-investing",
-        "hermes-agent",
-        "hk-stocks",
-        "mcp-server",
-        "openclaw",
-        "pi-agent",
-        "quantitative-finance",
-        "stock-analysis",
-        "stock-screener",
-        "technical-analysis",
-        "tushare",
-        "us-stocks",
-        "yfinance"
-      ],
-      "url": "https://github.com/Weaxs/stock-analysis-plugin",
-      "created_at": "2026-05-14T07:51:12Z",
-      "updated_at": "2026-12-09T05:41:44Z",
-      "category": "data_research",
-      "categories": [
-        "data_research"
-      ],
-      "use_cases": [
-        "金融数据",
-        "自主代理"
-      ]
-    },
-    {
       "id": 1291230518,
       "full_name": "xingtaxueshu/literature-review-skills",
       "description": "五个开源文献综述 agent skills：问题提炼、综述模块、方法比较、矛盾梳理、研究空白发现 | Five open agent skills for literature reviews: question refinement, review modules, method comparison, contradiction mapping, research gap discovery",
@@ -23273,6 +23273,47 @@
       ],
       "use_cases": [
         "通用研究"
+      ]
+    },
+    {
+      "id": 1225617968,
+      "full_name": "IrtezaAsadRizvi/ai-megalist",
+      "description": "Curated index of 200+ AI tools, one writeup per tool with hands-on takes. Covers coding, design, research, video, voice, agents, music, local LLMs. Compare alternatives, see real pricing, find the right tool for the job.",
+      "stars": 114,
+      "forks": 110,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-tools",
+        "ai-video",
+        "artificial-intelligence",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "claude",
+        "coding-ai",
+        "copilot",
+        "cursor",
+        "developer-tools",
+        "gemini",
+        "generative-ai",
+        "image-generation",
+        "llm",
+        "prompt-engineering",
+        "voice-ai"
+      ],
+      "url": "https://github.com/IrtezaAsadRizvi/ai-megalist",
+      "created_at": "2026-04-30T13:14:58Z",
+      "updated_at": "2026-12-10T22:25:54Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "资源列表"
       ]
     },
     {
@@ -23446,44 +23487,35 @@
       ]
     },
     {
-      "id": 1225617968,
-      "full_name": "IrtezaAsadRizvi/ai-megalist",
-      "description": "Curated index of 200+ AI tools, one writeup per tool with hands-on takes. Covers coding, design, research, video, voice, agents, music, local LLMs. Compare alternatives, see real pricing, find the right tool for the job.",
+      "id": 1280641283,
+      "full_name": "ZongziForu/cn-law-hub",
+      "description": "中国法条与法律法规检索 Agent Skill｜Chinese legal research Agent Skill for retrieving and verifying Chinese laws from official sources｜支持具体法条检索、现行有效核验、10 个官方法律数据源",
       "stars": 113,
-      "forks": 109,
-      "language": "TypeScript",
+      "forks": 18,
+      "language": "Python",
       "topics": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "ai-tools",
-        "ai-video",
-        "artificial-intelligence",
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "claude",
-        "coding-ai",
-        "copilot",
-        "cursor",
-        "developer-tools",
-        "gemini",
-        "generative-ai",
-        "image-generation",
-        "llm",
-        "prompt-engineering",
-        "voice-ai"
+        "agent-skills",
+        "china-law",
+        "chinese-law",
+        "claude-code-skill",
+        "claude-skills",
+        "codex-skills",
+        "legal-ai",
+        "legal-research",
+        "legal-tech",
+        "mcp",
+        "mcp-server"
       ],
-      "url": "https://github.com/IrtezaAsadRizvi/ai-megalist",
-      "created_at": "2026-04-30T13:14:58Z",
-      "updated_at": "2026-12-10T12:28:30Z",
+      "url": "https://github.com/ZongziForu/cn-law-hub",
+      "created_at": "2026-06-25T19:42:37Z",
+      "updated_at": "2026-12-11T01:28:41Z",
       "category": "general",
       "categories": [
         "general"
       ],
       "use_cases": [
         "自主代理",
-        "资源列表"
+        "代码研究"
       ]
     },
     {
@@ -23671,38 +23703,6 @@
       "use_cases": [
         "金融数据",
         "自主代理"
-      ]
-    },
-    {
-      "id": 1280641283,
-      "full_name": "ZongziForu/cn-law-hub",
-      "description": "中国法条与法律法规检索 Agent Skill｜Chinese legal research Agent Skill for retrieving and verifying Chinese laws from official sources｜支持具体法条检索、现行有效核验、10 个官方法律数据源",
-      "stars": 112,
-      "forks": 18,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "china-law",
-        "chinese-law",
-        "claude-code-skill",
-        "claude-skills",
-        "codex-skills",
-        "legal-ai",
-        "legal-research",
-        "legal-tech",
-        "mcp",
-        "mcp-server"
-      ],
-      "url": "https://github.com/ZongziForu/cn-law-hub",
-      "created_at": "2026-06-25T19:42:37Z",
-      "updated_at": "2026-12-10T13:24:00Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "代码研究"
       ]
     },
     {
@@ -24400,6 +24400,26 @@
       ]
     },
     {
+      "id": 1468191644,
+      "full_name": "allenai/dr-tulu2",
+      "description": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "stars": 107,
+      "forks": 12,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/allenai/dr-tulu2",
+      "created_at": "2026-11-23T02:22:46Z",
+      "updated_at": "2026-12-10T22:45:38Z",
+      "category": "deep_research",
+      "categories": [
+        "deep_research"
+      ],
+      "use_cases": [
+        "深度研究",
+        "自主代理"
+      ]
+    },
+    {
       "id": 894440970,
       "full_name": "hexo-ai/agent-from-scratch",
       "description": "agent-from-scratch is a Python-based repository designed for developers and researchers interested in understanding the inner workings of single and multi-agent systems",
@@ -24809,26 +24829,6 @@
       ]
     },
     {
-      "id": 1468191644,
-      "full_name": "allenai/dr-tulu2",
-      "description": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-      "stars": 105,
-      "forks": 12,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/allenai/dr-tulu2",
-      "created_at": "2026-11-23T02:22:46Z",
-      "updated_at": "2026-12-10T06:11:40Z",
-      "category": "deep_research",
-      "categories": [
-        "deep_research"
-      ],
-      "use_cases": [
-        "深度研究",
-        "自主代理"
-      ]
-    },
-    {
       "id": 1039636210,
       "full_name": "davidegat/happy-prompts",
       "description": "Utterly unelegant prompts for local LLMs, with scary results.",
@@ -24863,6 +24863,49 @@
       ],
       "use_cases": [
         "通用研究"
+      ]
+    },
+    {
+      "id": 1183410458,
+      "full_name": "AlterLab-IEU/AlterLab-Academic-Skills",
+      "description": "241 evaluated academic Claude/agent skills across 18 research domains — bioinformatics, cheminformatics, data science, databases, clinical, social science, Turkish academia & more. Every skill ships an executable eval. Citation verifier, research→write→review pipeline, 7 multi-agent workflows. Claude Code plugins; also Cursor, Codex, Gemini CLI.",
+      "stars": 105,
+      "forks": 21,
+      "language": "Python",
+      "topics": [
+        "academic-research",
+        "agent-skills",
+        "anthropic",
+        "bioinformatics",
+        "cheminformatics",
+        "citation",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "clinical-research",
+        "data-science",
+        "data-visualization",
+        "llm-agents",
+        "model-context-protocol",
+        "prompt-engineering",
+        "reproducible-research",
+        "research-tools",
+        "scientific-computing",
+        "scientific-writing",
+        "turkish-academia"
+      ],
+      "url": "https://github.com/AlterLab-IEU/AlterLab-Academic-Skills",
+      "created_at": "2026-03-16T15:24:02Z",
+      "updated_at": "2026-12-10T17:15:16Z",
+      "category": "literature",
+      "categories": [
+        "literature"
+      ],
+      "use_cases": [
+        "学术文献",
+        "自主代理",
+        "实验自动化",
+        "代码研究"
       ]
     },
     {
@@ -25026,49 +25069,6 @@
         "自主代理",
         "实验自动化",
         "AI 训练"
-      ]
-    },
-    {
-      "id": 1183410458,
-      "full_name": "AlterLab-IEU/AlterLab-Academic-Skills",
-      "description": "241 evaluated academic Claude/agent skills across 18 research domains — bioinformatics, cheminformatics, data science, databases, clinical, social science, Turkish academia & more. Every skill ships an executable eval. Citation verifier, research→write→review pipeline, 7 multi-agent workflows. Claude Code plugins; also Cursor, Codex, Gemini CLI.",
-      "stars": 104,
-      "forks": 21,
-      "language": "Python",
-      "topics": [
-        "academic-research",
-        "agent-skills",
-        "anthropic",
-        "bioinformatics",
-        "cheminformatics",
-        "citation",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "clinical-research",
-        "data-science",
-        "data-visualization",
-        "llm-agents",
-        "model-context-protocol",
-        "prompt-engineering",
-        "reproducible-research",
-        "research-tools",
-        "scientific-computing",
-        "scientific-writing",
-        "turkish-academia"
-      ],
-      "url": "https://github.com/AlterLab-IEU/AlterLab-Academic-Skills",
-      "created_at": "2026-03-16T15:24:02Z",
-      "updated_at": "2026-12-10T15:53:14Z",
-      "category": "literature",
-      "categories": [
-        "literature"
-      ],
-      "use_cases": [
-        "学术文献",
-        "自主代理",
-        "实验自动化",
-        "代码研究"
       ]
     },
     {
@@ -26236,7 +26236,7 @@
       "full_name": "0x11c11e/awesome-ai-research-tools",
       "description": "A curated list of AI tools specifically designed to assist in research activities, including tools for literature reviews, citation management, data analysis, and more. This repository is intended for researchers, students, and professionals who want to leverage AI to enhance their research workflows.",
       "stars": 97,
-      "forks": 83,
+      "forks": 84,
       "language": "",
       "topics": [
         "ai",
@@ -26688,6 +26688,25 @@
       ]
     },
     {
+      "id": 1480475446,
+      "full_name": "Imbernoulli/fantastic-ml",
+      "description": "FantasticML: machine-learning research tasks for AI agents",
+      "stars": 94,
+      "forks": 4,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/Imbernoulli/fantastic-ml",
+      "created_at": "2026-12-02T09:00:20Z",
+      "updated_at": "2026-12-10T20:55:12Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 834766081,
       "full_name": "junhua/awesome-llm-agents",
       "description": "A Collection of High Quality research papers and open-source projects about LLM-agents",
@@ -26900,25 +26919,6 @@
       ]
     },
     {
-      "id": 1480475446,
-      "full_name": "Imbernoulli/fantastic-ml",
-      "description": "FantasticML: machine-learning research tasks for AI agents",
-      "stars": 91,
-      "forks": 4,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/Imbernoulli/fantastic-ml",
-      "created_at": "2026-12-02T09:00:20Z",
-      "updated_at": "2026-12-10T13:47:34Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
-      ]
-    },
-    {
       "id": 1027259947,
       "full_name": "hoangsonww/Agentic-AI-Pipeline",
       "description": "🦾 A production‑ready research outreach AI agent that plans, discovers, reasons, uses tools, auto‑builds cited briefings, and drafts tailored emails with tool‑chaining, memory, tests, and turnkey Docker, AWS, Ansible & Terraform deploys. Bonus: An Agentic RAG System & a Coding Pipeline with multistep planning, self-critique, and autonomous agents.",
@@ -27069,6 +27069,26 @@
       "use_cases": [
         "学术文献",
         "自主代理"
+      ]
+    },
+    {
+      "id": 1485339881,
+      "full_name": "facebookresearch/Mini-Frontier-Lab",
+      "description": "Can agents automate AI research and train language models from scratch?",
+      "stars": 89,
+      "forks": 7,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
+      "created_at": "2026-12-06T03:13:06Z",
+      "updated_at": "2026-12-11T01:48:06Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "AI 训练"
       ]
     },
     {
@@ -27228,6 +27248,25 @@
       ]
     },
     {
+      "id": 1373965638,
+      "full_name": "yifanzhang-pro/Agora",
+      "description": "Agora: Git as Shared Memory for Collective AutoResearch (arXiv:2609.18094)",
+      "stars": 88,
+      "forks": 6,
+      "language": "HTML",
+      "topics": [],
+      "url": "https://github.com/yifanzhang-pro/Agora",
+      "created_at": "2026-09-17T05:10:46Z",
+      "updated_at": "2026-12-10T22:38:11Z",
+      "category": "literature",
+      "categories": [
+        "literature"
+      ],
+      "use_cases": [
+        "学术文献"
+      ]
+    },
+    {
       "id": 1265723269,
       "full_name": "chenpy2000/deep-research-agent",
       "description": "My agent pipeline from scratch",
@@ -27342,25 +27381,6 @@
         "深度研究",
         "知识库",
         "自主代理"
-      ]
-    },
-    {
-      "id": 1373965638,
-      "full_name": "yifanzhang-pro/Agora",
-      "description": "Agora: Git as Shared Memory for Collective AutoResearch (arXiv:2609.18094)",
-      "stars": 87,
-      "forks": 6,
-      "language": "HTML",
-      "topics": [],
-      "url": "https://github.com/yifanzhang-pro/Agora",
-      "created_at": "2026-09-17T05:10:46Z",
-      "updated_at": "2026-11-23T06:14:14Z",
-      "category": "literature",
-      "categories": [
-        "literature"
-      ],
-      "use_cases": [
-        "学术文献"
       ]
     },
     {
@@ -27589,26 +27609,6 @@
       "use_cases": [
         "网页搜索",
         "自主代理"
-      ]
-    },
-    {
-      "id": 1485339881,
-      "full_name": "facebookresearch/Mini-Frontier-Lab",
-      "description": "Can agents automate AI research and train language models from scratch?",
-      "stars": 86,
-      "forks": 7,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/facebookresearch/Mini-Frontier-Lab",
-      "created_at": "2026-12-06T03:13:06Z",
-      "updated_at": "2026-12-10T12:35:54Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "AI 训练"
       ]
     },
     {
@@ -28032,34 +28032,6 @@
       ]
     },
     {
-      "id": 1480010460,
-      "full_name": "quimorpheus/alphamorph-1.0",
-      "description": "An evolving artificial brain. Open brain architecture, cognitive circuits, evolutionary computation and reproducible research.",
-      "stars": 83,
-      "forks": 28,
-      "language": "Python",
-      "topics": [
-        "adaptive-systems",
-        "ai-research",
-        "artificial-brain",
-        "artificial-intelligence",
-        "cognitive-architecture",
-        "evolutionary-computation",
-        "neuroevolution",
-        "reproducible-research"
-      ],
-      "url": "https://github.com/quimorpheus/alphamorph-1.0",
-      "created_at": "2026-12-01T23:45:56Z",
-      "updated_at": "2026-12-10T06:55:04Z",
-      "category": "data_research",
-      "categories": [
-        "data_research"
-      ],
-      "use_cases": [
-        "金融数据"
-      ]
-    },
-    {
       "id": 881862334,
       "full_name": "zjlrock777/Awesome-LLM-Agents-Scientific-Discovery",
       "description": "A curated list of LLM powered AI Agents in Biomedical Research. Medical Image Analysis, Multi-omics Genomics Analysis, Biomedical Scientific Discoveries...",
@@ -28378,26 +28350,6 @@
       ]
     },
     {
-      "id": 1371223293,
-      "full_name": "fedman0/Arad-Code",
-      "description": "AI-powered SAST agent for security research",
-      "stars": 80,
-      "forks": 7,
-      "language": "Python",
-      "topics": [],
-      "url": "https://github.com/fedman0/Arad-Code",
-      "created_at": "2026-09-15T09:44:20Z",
-      "updated_at": "2026-11-24T19:30:52Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "代码研究"
-      ]
-    },
-    {
       "id": 1248385157,
       "full_name": "ngtiendong/Academic-Research-Agent-Skill",
       "description": "Human-guided Research Agent Skill for Master and PhD students in CS, AI, math, and engineering: literature grounding, novelty gates, math formalization, experiment planning, reviewer simulation, and claim verification.",
@@ -28473,6 +28425,26 @@
       ],
       "use_cases": [
         "学术文献",
+        "自主代理",
+        "代码研究"
+      ]
+    },
+    {
+      "id": 1371223293,
+      "full_name": "fedman0/Arad-Code",
+      "description": "AI-powered SAST agent for security research",
+      "stars": 79,
+      "forks": 7,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/fedman0/Arad-Code",
+      "created_at": "2026-09-15T09:44:20Z",
+      "updated_at": "2026-12-10T19:19:45Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
         "自主代理",
         "代码研究"
       ]
@@ -28699,13 +28671,13 @@
       "id": 1198464533,
       "full_name": "CherYou/AutoResearchBench",
       "description": "Official Repo: AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery",
-      "stars": 78,
+      "stars": 79,
       "forks": 3,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/CherYou/AutoResearchBench",
       "created_at": "2026-04-01T12:58:33Z",
-      "updated_at": "2026-11-30T12:53:29Z",
+      "updated_at": "2026-12-11T01:46:37Z",
       "category": "literature",
       "categories": [
         "literature"
@@ -28715,6 +28687,34 @@
         "自主代理",
         "实验自动化",
         "竞争分析"
+      ]
+    },
+    {
+      "id": 1480010460,
+      "full_name": "quimorpheus/alphamorph-1.0",
+      "description": "An evolving artificial brain. Open brain architecture, cognitive circuits, evolutionary computation and reproducible research.",
+      "stars": 78,
+      "forks": 28,
+      "language": "Python",
+      "topics": [
+        "adaptive-systems",
+        "ai-research",
+        "artificial-brain",
+        "artificial-intelligence",
+        "cognitive-architecture",
+        "evolutionary-computation",
+        "neuroevolution",
+        "reproducible-research"
+      ],
+      "url": "https://github.com/quimorpheus/alphamorph-1.0",
+      "created_at": "2026-12-01T23:45:56Z",
+      "updated_at": "2026-12-10T21:46:20Z",
+      "category": "data_research",
+      "categories": [
+        "data_research"
+      ],
+      "use_cases": [
+        "金融数据"
       ]
     },
     {
@@ -29768,6 +29768,34 @@
       ]
     },
     {
+      "id": 1194354315,
+      "full_name": "Kuberwastaken/litmus",
+      "description": "Run a Parallel Autonomous ML Research Organization on your OpenClaw instance. ",
+      "stars": 73,
+      "forks": 11,
+      "language": "HTML",
+      "topics": [
+        "agentic-ai",
+        "autoresearch",
+        "litmus",
+        "machine-learning",
+        "ml-research",
+        "openclaw",
+        "openclaw-skill",
+        "research"
+      ],
+      "url": "https://github.com/Kuberwastaken/litmus",
+      "created_at": "2026-03-28T08:34:46Z",
+      "updated_at": "2026-12-10T17:57:58Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 1316065836,
       "full_name": "Funluned/vetresearch-workbench",
       "description": "Evidence-grounded veterinary research workbench with local RAG, bounded LLM agents, auditable tool use, citations, abstention, and human review.",
@@ -29834,34 +29862,6 @@
       "use_cases": [
         "自主代理",
         "AI 训练"
-      ]
-    },
-    {
-      "id": 1194354315,
-      "full_name": "Kuberwastaken/litmus",
-      "description": "Run a Parallel Autonomous ML Research Organization on your OpenClaw instance. ",
-      "stars": 72,
-      "forks": 10,
-      "language": "HTML",
-      "topics": [
-        "agentic-ai",
-        "autoresearch",
-        "litmus",
-        "machine-learning",
-        "ml-research",
-        "openclaw",
-        "openclaw-skill",
-        "research"
-      ],
-      "url": "https://github.com/Kuberwastaken/litmus",
-      "created_at": "2026-03-28T08:34:46Z",
-      "updated_at": "2026-07-26T10:54:45Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
       ]
     },
     {
@@ -30494,7 +30494,7 @@
       "full_name": "mnemoverse/awesome-agent-memory",
       "description": "A curated list of memory systems, frameworks, benchmarks, and research for AI agents.",
       "stars": 69,
-      "forks": 108,
+      "forks": 112,
       "language": "",
       "topics": [
         "agent-memory",
@@ -30861,7 +30861,7 @@
       "full_name": "roan-maverick/ai-trading-strategy-agents",
       "description": "Plug in any LLM and spin up a swarm of AI quant agents that research markets 24/7, find mispricings, generate strategies, backtest them on years of data and keep only the high-Sharpe winners.",
       "stars": 68,
-      "forks": 23,
+      "forks": 24,
       "language": "Python",
       "topics": [],
       "url": "https://github.com/roan-maverick/ai-trading-strategy-agents",
@@ -32443,6 +32443,33 @@
       ]
     },
     {
+      "id": 1270436690,
+      "full_name": "theheavenlyd3mon/hermes-profiles",
+      "description": "Collection of Hermes Agent profiles — persona-driven AI agent configurations for orchestration, coding, and research.",
+      "stars": 63,
+      "forks": 3,
+      "language": "Python",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "hermes-agent",
+        "llm",
+        "personas",
+        "prompt-engineering"
+      ],
+      "url": "https://github.com/theheavenlyd3mon/hermes-profiles",
+      "created_at": "2026-06-15T17:59:07Z",
+      "updated_at": "2026-12-10T19:04:25Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "资源列表"
+      ]
+    },
+    {
       "id": 1203911537,
       "full_name": "MetamusicX/zissa-wiki",
       "description": "Zissa Wiki — an LLM-maintained research knowledge base in plain markdown, maintained by any AI agent (Claude, Codex, Gemini, DeepSeek, Kimi, Grok, Mistral or any chat app). Implements Karpathy's LLM Wiki pattern; checks every quote against its source.",
@@ -32598,33 +32625,6 @@
         "自主代理",
         "实验自动化",
         "代码研究"
-      ]
-    },
-    {
-      "id": 1270436690,
-      "full_name": "theheavenlyd3mon/hermes-profiles",
-      "description": "Collection of Hermes Agent profiles — persona-driven AI agent configurations for orchestration, coding, and research.",
-      "stars": 62,
-      "forks": 3,
-      "language": "Python",
-      "topics": [
-        "agent-orchestration",
-        "ai-agents",
-        "hermes-agent",
-        "llm",
-        "personas",
-        "prompt-engineering"
-      ],
-      "url": "https://github.com/theheavenlyd3mon/hermes-profiles",
-      "created_at": "2026-06-15T17:59:07Z",
-      "updated_at": "2026-11-30T13:10:26Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "资源列表"
       ]
     },
     {
@@ -32951,6 +32951,57 @@
       ]
     },
     {
+      "id": 1335120772,
+      "full_name": "Hazrat-Ali9/AI-Agents-Autonomous-Scientific-Discovery",
+      "description": "⚽ AI ⚾ Agents 🥎 Autonomous 🏀 Scientific 🏐 Discovery 🏈 is ⛸ an 🎳 advanced 🎮 research 🏆project 🥋 exploring 🎒how 📟 AI ☎ agents 📔 Large 📕 Language 📗 Models📘scientific 📙reasoning 📚 tool 📓 use 📒 autonomous 📃experimentation 💴 can 🧰 transform 🪣 the 🧺 scientific 📁 discovery 🔋 process 📻",
+      "stars": 61,
+      "forks": 0,
+      "language": "",
+      "topics": [
+        "ai-agents",
+        "automated-testing",
+        "autonomus",
+        "science",
+        "science-fiction"
+      ],
+      "url": "https://github.com/Hazrat-Ali9/AI-Agents-Autonomous-Scientific-Discovery",
+      "created_at": "2026-08-15T13:43:57Z",
+      "updated_at": "2026-12-10T17:44:07Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理",
+        "实验自动化"
+      ]
+    },
+    {
+      "id": 1335120543,
+      "full_name": "Hazrat-Ali9/Self-Evolving-AI-Agents-with-Long-Term-Memory",
+      "description": "🐯 Self 🐩 Evolving 🦄 AI 🦁 Agents 🐱 with 🦫 Long 🐲 Term 🐬 Memory 🦖 is 🦚 an 🦋 advanced 🌺 research🌲exploring🍄the 🐉 next 🐸 generation 🦥 of 🧁 autonomous 🚂 AI 🚋 agents 🚞 capable ✈ of 🚀 remembering 🛬 experiences 🚁 learning 🧳 from 🚠 interactions 🚟 adapting ☔ their ⛱ behavior 🌈 continuously 🚢 improving ⛴ over 🛢 time 🚛",
+      "stars": 61,
+      "forks": 0,
+      "language": "",
+      "topics": [
+        "evolving",
+        "evolving-agents",
+        "evolving-ai",
+        "evolving-neural-networks",
+        "python"
+      ],
+      "url": "https://github.com/Hazrat-Ali9/Self-Evolving-AI-Agents-with-Long-Term-Memory",
+      "created_at": "2026-08-15T13:43:38Z",
+      "updated_at": "2026-12-10T17:44:04Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
+      ]
+    },
+    {
       "id": 159868264,
       "full_name": "Valdinious/Carbon-Footprint-Multi-Agent-Reinforcement-Learning",
       "description": "Reducing Global Carbon Footprint based on Multi-Agent Reinforcement Learning - School of AI Fellowship Research",
@@ -33199,57 +33250,6 @@
       ]
     },
     {
-      "id": 1335120772,
-      "full_name": "Hazrat-Ali9/AI-Agents-Autonomous-Scientific-Discovery",
-      "description": "⚽ AI ⚾ Agents 🥎 Autonomous 🏀 Scientific 🏐 Discovery 🏈 is ⛸ an 🎳 advanced 🎮 research 🏆project 🥋 exploring 🎒how 📟 AI ☎ agents 📔 Large 📕 Language 📗 Models📘scientific 📙reasoning 📚 tool 📓 use 📒 autonomous 📃experimentation 💴 can 🧰 transform 🪣 the 🧺 scientific 📁 discovery 🔋 process 📻",
-      "stars": 60,
-      "forks": 0,
-      "language": "",
-      "topics": [
-        "ai-agents",
-        "automated-testing",
-        "autonomus",
-        "science",
-        "science-fiction"
-      ],
-      "url": "https://github.com/Hazrat-Ali9/AI-Agents-Autonomous-Scientific-Discovery",
-      "created_at": "2026-08-15T13:43:57Z",
-      "updated_at": "2026-12-09T01:58:59Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理",
-        "实验自动化"
-      ]
-    },
-    {
-      "id": 1335120543,
-      "full_name": "Hazrat-Ali9/Self-Evolving-AI-Agents-with-Long-Term-Memory",
-      "description": "🐯 Self 🐩 Evolving 🦄 AI 🦁 Agents 🐱 with 🦫 Long 🐲 Term 🐬 Memory 🦖 is 🦚 an 🦋 advanced 🌺 research🌲exploring🍄the 🐉 next 🐸 generation 🦥 of 🧁 autonomous 🚂 AI 🚋 agents 🚞 capable ✈ of 🚀 remembering 🛬 experiences 🚁 learning 🧳 from 🚠 interactions 🚟 adapting ☔ their ⛱ behavior 🌈 continuously 🚢 improving ⛴ over 🛢 time 🚛",
-      "stars": 60,
-      "forks": 0,
-      "language": "",
-      "topics": [
-        "evolving",
-        "evolving-agents",
-        "evolving-ai",
-        "evolving-neural-networks",
-        "python"
-      ],
-      "url": "https://github.com/Hazrat-Ali9/Self-Evolving-AI-Agents-with-Long-Term-Memory",
-      "created_at": "2026-08-15T13:43:38Z",
-      "updated_at": "2026-12-09T01:58:56Z",
-      "category": "general",
-      "categories": [
-        "general"
-      ],
-      "use_cases": [
-        "自主代理"
-      ]
-    },
-    {
       "id": 878125641,
       "full_name": "Mustafa-Esoofally/AI-researcher-phidata",
       "description": "",
@@ -33355,6 +33355,25 @@
       "use_cases": [
         "自主代理",
         "竞争分析"
+      ]
+    },
+    {
+      "id": 1487869630,
+      "full_name": "Vuslat022/Research-Harness-agent",
+      "description": "",
+      "stars": 59,
+      "forks": 47,
+      "language": "Python",
+      "topics": [],
+      "url": "https://github.com/Vuslat022/Research-Harness-agent",
+      "created_at": "2026-12-08T02:46:32Z",
+      "updated_at": "2026-12-11T01:57:05Z",
+      "category": "general",
+      "categories": [
+        "general"
+      ],
+      "use_cases": [
+        "自主代理"
       ]
     },
     {
